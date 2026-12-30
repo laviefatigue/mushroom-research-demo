@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "world_id": "mushroom-research-demo",
+  "title": "Mushroom Research Demo",
+  "units_dir": "units",
+  "skin": "art-bible.md",
+  "laws": "art-bible.md",
+  "tokens": "design-tokens.json",
+  "ratings": "ratings.jsonl",
+  "director_lock": "director-lock.json",
+  "kinds": [
+    "prop",
+    "backplate",
+    "shot",
+    "screen",
+    "image",
+    "sprite",
+    "plate",
+    "cut"
+  ],
+  "fidelity_ladder": [
+    {
+      "rung": 1,
+      "label": "silhouette-svg",
+      "evidence": [
+        "01-model-packet/*.svg (flat monochrome orthographic schematic)"
+      ]
+    },
+    {
+      "rung": 2,
+      "label": "flat-greybox",
+      "evidence": [
+        "02-wip flat-color captures, console_errors 0"
+      ]
+    },
+    {
+      "rung": 3,
+      "label": "final-texture",
+      "evidence": [
+        "03-dailies sealed renders rated by the Director"
+      ]
+    }
+  ],
+  "gates": {
+    "prop_min_photos": 3,
+    "prop_requires_svg": true,
+    "backplate_requires_camera_proxy": true,
+    "backplate_wireframe_extensions": [
+      "svg",
+      "png"
+    ],
+    "shot_requires_layout": true,
+    "version_pattern": "^v[0-9]{3}$",
+    "max_console_errors": 0,
+    "wip_rev_increment": 1,
+    "owner_rating_keys": [
+      "unit_id",
+      "kind",
+      "rev",
+      "model",
+      "session_id",
+      "tokens",
+      "verdict"
+    ],
+    "verdicts": [
+      "love",
+      "okay",
+      "nope"
+    ],
+    "publish_required_keys": [
+      "unit_id",
+      "kind",
+      "asset",
+      "asset_sha256",
+      "commit_sha",
+      "source_rev"
+    ],
+    "publish_require_love": false,
+    "publish_require_daily_hash_match": true,
+    "owner_rating_require_pointer": true
+  },
+  "review_policy": {
+    "require_sighted": true,
+    "non_sighted_routes": [
+      "antigravity/gemini-4-carbon-high",
+      "antigravity/gemini-4-carbon-medium",
+      "antigravity/gemini-4-carbon-low"
+    ],
+    "require_route_differs": true,
+    "require_cross_provider": true,
+    "require_blind": true
+  }
+}

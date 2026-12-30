@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+units/*/02-wip/
+units/*/03-dailies/
+units/*/01-model-packet/baseline/
+units/*/05-published/v*/
+.DS_Store
+Thumbs.db

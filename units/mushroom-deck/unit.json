@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.0",
+  "unit_id": "mushroom-deck",
+  "kind": "screen",
+  "title": "Mushroom Research Demo Visual-First Deck",
+  "world": "mushroom-research-demo",
+  "dailies": [
+    {
+      "rev": "v001",
+      "sha256": "9f9d066e8a2e2166ac3e92478936f6a6bcb207c05ac860b8de648d0bd3ff19bb",
+      "sealed_at": "2026-12-30T00:26:24.305Z"
+    },
+    {
+      "rev": "v002",
+      "sha256": "41d76bd26fc94a5a5b9abd62b85715c92c8451900d14660dc9568a703c828dc2",
+      "sealed_at": "2026-12-30T00:49:10.483Z"
+    },
+    {
+      "rev": "v003",
+      "sha256": "34030d11552b24a8d859e341fff1effbf7da149ed2308d7d94c3db47e72dfe29",
+      "sealed_at": "2026-12-30T02:48:37.653Z"
+    }
+  ],
+  "dispatches": [
+    {
+      "slot": "layout",
+      "lane": "layout",
+      "rev": "v001",
+      "builder_route": "antigravity/claude-opus-5-5-high",
+      "builder_session_id": "task2-v001",
+      "dispatched_at": "2026-12-29T22:22:37.136Z"
+    },
+    {
+      "slot": "polish",
+      "lane": "polish",
+      "rev": "v002",
+      "builder_route": "antigravity/gemini-4-neon-high",
+      "builder_session_id": "task3b-v002",
+      "dispatched_at": "2026-12-30T00:34:50.574Z"
+    },
+    {
+      "slot": "visuals",
+      "lane": "visuals",
+      "rev": "v003",
+      "builder_route": "antigravity/gemini-4-neon-high",
+      "builder_session_id": "task3c-v003",
+      "dispatched_at": "2026-12-30T02:27:26.251Z"
+    }
+  ]
+}

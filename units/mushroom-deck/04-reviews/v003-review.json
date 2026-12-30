@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "unit_id": "mushroom-deck",
+  "rev": "v003",
+  "blind": true,
+  "reviewer_route": "codex/gpt-6-luna",
+  "reviewer_sighted": true,
+  "reviewer_session_id": "rev-v003-codex",
+  "reviewed_at": "2026-12-30T03:12:00Z",
+  "verdict": "revise",
+  "sighted_asset_sha256s": {
+    "visual-survey-v003.webp": "7a55acfc9cba2885a1019d022ca0e66350045737fb2ee0a07fc5f28582fe4a72",
+    "slides/s00-1920.webp": "389ca14fea9950b5eacf4131f6460117f34ead8cdba0cb225f8a091d77a43d3f",
+    "slides/s01-1920.webp": "e38bbe4721c8b1fa513436dbc997a93a0b92766732d6ce3aaab238ffc9730172",
+    "slides/s03-1920.webp": "2312481101c73b5aa5e90b96b2f63465ba1096a213d9d0b259cf05c6b6547123",
+    "slides/s03-lower-1920.webp": "ba755f9330be2d658038d3d77c30ccecc995e476212e8924311491a65f784dfb",
+    "slides/s04-1920.webp": "3080455a7b11568e5c077ba69323b9643eb993e4663c8ecb322d492f1f55df9f",
+    "slides/s05-1920.webp": "320894c03115b8f4fb624c58f44162de09d37244c18784d9a21008fea77a75fb",
+    "slides/s07-1920.webp": "873acec57a4913c02e344b0b7bc567221b609e14ef3b0c0511192370c782dfb9",
+    "slides/s08-1920.webp": "205f17f5a69729b7e6b5a0991ba743df9afd5c281208269de65fc9c96b9c3689",
+    "slides/s09-1920.webp": "88a91d59c02ef7f5ba137af57539995b176487d81f56c5fa172f782bec4ea6ae",
+    "responsive/s01-1024.webp": "1e89f5db36a3687b162305112ff130af9328285af7ec2870d779ca9c8c22f80c",
+    "responsive/s03-1024.webp": "040fd375dcd1e50f546a839513acc4ef7e3ba5cf11e506e762b0cffd9f59d804",
+    "responsive/s07-1280.webp": "6d2721e7a27e3cc7a43ae0e0bd07955c28b7fe5d66df0f7242ff41bbe725adfc",
+    "responsive/s03-390.webp": "0299c5a5b6718580819121d9f28e5ec71bf63f8d33fd7f1e050a067e842f6234",
+    "responsive/s05-390.webp": "80edb67dafcc1f2031158ae9d5e710c584eeeefe2cd3c0b1fa5e65ba6b5b24ab"
+  },
+  "structural_bans_check": {
+    "no_pure_black_or_flat_white": true,
+    "no_style_zoom_shrinkage": true,
+    "visuals_before_prose": true,
+    "legible_typography_and_responsive": false,
+    "zero_console_errors_and_dead_clicks": true,
+    "zero_boxed_inline_citations": true,
+    "zero_bottom_rail_overlap": false
+  },
+  "observed_vs_expected": [
+    {
+      "slide": "s03 / all spreads, 1920px",
+      "observed": "Visual survey and captures show a substantial readability transformation: centered editorial canvas, larger type, quieter typography, unboxed citation treatment and flatter card hierarchy. Primary visuals lead; s03 charts and formula are separated into calm blocks.",
+      "expected": "Every spread should read as a human-scale editorial page with no inline citation boxes, nested card clutter, or visual-first hierarchy violations.",
+      "status": "pass",
+      "target_metric": "All 11 spreads; body 16px and minimum 12px per smells report; zero boxed-citation slides."
+    },
+    {
+      "slide": "responsive 1024px and 1280px",
+      "observed": "At s01-1024 the next species cards continue below the visible stage and the fixed bottom strip covers the lower portion; at s03-1024 the second content card is visibly obscured by the rail; s07-1280 calculator content is behind the rail.",
+      "expected": "Scrollable content may continue, but the bottom navigation must not cover or clip content at any viewport.",
+      "status": "blocker",
+      "target_metric": "Zero pixels of content hidden beneath nav; preserve stage/rail non-overlap and verify at 1280x720 and 1024x768."
+    },
+    {
+      "slide": "responsive 390px s03 and s05",
+      "observed": "At s03-390 the next card is clipped by the bottom rail; at s05-390 the map caption/content below it is visibly hidden behind the rail. Scroll affordance also sits over content immediately above the rail.",
+      "expected": "Mobile spreads stack naturally and remain readable; bottom rail never occludes content.",
+      "status": "blocker",
+      "target_metric": "At 390x844, scroll to representative content boundaries and show no content behind fixed nav or scroll CTA."
+    },
+    {
+      "slide": "interactive walkthrough",
+      "observed": "Walkthrough reports 32 interactions, all passed; zero dead clicks, offscreen feedback, silent errors, console/page errors and blocker smells. Nav, roadmap jump, map visible, finder filters, tabs, calculator, buylist, citation jump and source filters all have successful recorded outcomes.",
+      "expected": "All visible controls wired; real task continuity and immediate feedback, with zero dead clicks or errors.",
+      "status": "pass",
+      "target_metric": "32 interactions tested; dead_clicks=0; offscreen_feedback=0; silent_errors=0; blocker_smells=0."
+    },
+    {
+      "slide": "responsive layout checks vs pixels",
+      "observed": "smells.json claims no overlap at all five sizes (max_overlap_px=0), but the requested responsive captures visibly show content obscured at rail boundaries.",
+      "expected": "Mechanical geometry and pixels agree; no clipped content or bottom-rail overlap.",
+      "status": "blocker",
+      "target_metric": "Reconcile layout detector with pixels; rerun overlap checks against scrollable content at 1920x1080, 1440x900, 1280x720, 1024x768 and 390x844."
+    }
+  ],
+  "freeze_list": [
+    "Editorial centered reading canvas, 16px body typography and restrained display hierarchy.",
+    "Unboxed quiet citation styling and calm Sources footer rows.",
+    "Warm archival palette and flatter card surfaces.",
+    "s03 comparison evidence cards and bag-formula visual hierarchy.",
+    "Visible lead map and live calculator on initial spread entry; retain all verified interactions."
+  ],
+  "polish_notes": [
+    "Resolve bottom-rail and scroll-CTA occlusion on 1280, 1024 and 390px captures; do not accept the smells geometry assertion until it matches rendered pixels.",
+    "Confirm full spread review at 1440 and 1920 after the rail fix; sampled wide captures read cleanly and calm.",
+    "Preserve the current visual transformation; the remaining return is specifically responsive occlusion, not a request to restore dense boxed layouts."
+  ],
+  "summary": "The v003 pixels verify a strong human-readability transformation: s03 and the sampled spreads are calmer, more spacious, visually led, and free of the former inline citation-pill clutter. However, responsive captures at 1280, 1024 and 390px show content visibly hidden beneath the bottom rail despite the UX log claiming zero overlap, so the daily is returned for a focused rail/scroll-CTA correction; the tested interactions otherwise pass."
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.0",
+  "unit_id": "mushroom-deck",
+  "rev": "v002",
+  "blind": true,
+  "reviewer_route": "codex/gpt-6-luna",
+  "reviewer_sighted": true,
+  "reviewer_session_id": "rev-v002-codex",
+  "reviewed_at": "2026-12-30T00:53:21.265Z",
+  "verdict": "revise",
+  "sighted_asset_sha256s": {
+    "visual-survey-v002.webp": "16bef59b56189b63983b42eff281b5c2f260c3c00995b22ccb2161bcb330d68f",
+    "slides/s00-1920.webp": "9b8a3c78339b413340b937fa8cc633d52b36d7815fd3432614b004159abc1623",
+    "slides/s02-1920.webp": "ed169e333c1188c99980fc1a69fe8af46196df9eb517ad20eb7090bd96196827",
+    "slides/s03-1920.webp": "457a2c97b9e74ba993f628d12be5500d181eb6aed91c7948a6bcbc96dc4cc1d8",
+    "slides/s05-1920.webp": "62b1ee19ebd4588e77bacf4ad3bc6b741ce94b00abe571d1900bf024dcfcc321",
+    "slides/s07-1920.webp": "607560540755ab202681f16d154b38840961eea35e9e0408ccb8d52554e6c219",
+    "slides/s08-1920.webp": "c042285e626618c7c4dca9457468de387d77d9b829c5b66f4ece06ff96e24102",
+    "slides/s09-1920.webp": "f66c161c605fef5eaa0ac31f68fa78cc4cb4d823a9568040d8eb81e39d29d884",
+    "responsive/s01-1024.webp": "0a95fdb970e447ac8a54699ed7bc377f5203ddcd80243f37548633b1595530be",
+    "responsive/s05-390.webp": "8c2076a68e87e1e266a307ca5007244ec20de9c8b8ff31f775e169ca3f22a2c2",
+    "responsive/s03-1440.webp": "d75c97e6ac4e08ee5022f31435ea45dc900a6a8817c556637e27e0916f6f00e3",
+    "responsive/s07-1280.webp": "3f5483025e50da0f66fc9d5032851d5cf729e6457ce39aa239fa0a61802afc7e"
+  },
+  "structural_bans_check": {
+    "no_pure_black_or_flat_white": true,
+    "no_style_zoom_shrinkage": true,
+    "visuals_before_prose": true,
+    "legible_typography_and_responsive": false,
+    "zero_console_errors_and_dead_clicks": true
+  },
+  "observed_vs_expected": [
+    {
+      "slide": "s01 / 1024x768",
+      "observed": "Species comparison cards reflow to three columns and the lower row is clearly visibly masked by fixed bottom navigation; scroll cue helps but does not clear the overlap.",
+      "expected": "Responsive cards remain readable and fixed navigation does not obscure content.",
+      "status": "blocker",
+      "target_metric": "At 1024x768, provide enough bottom safe-area/padding or a non-overlapping nav so every card can scroll fully above it."
+    },
+    {
+      "slide": "s03 / 1440x900",
+      "observed": "The correction panels are more compact, but the bottom mentor/grant row is still visibly dimmed/covered by fixed navigation at the viewport edge.",
+      "expected": "No clipped or obscured content across supported viewports.",
+      "status": "minor",
+      "target_metric": "Keep the full bottom row unobscured at 1440x900; add scroll padding or move nav out of content viewport."
+    },
+    {
+      "slide": "s05 / 390x844",
+      "observed": "Map header is now compact and legible, map and legend remain prominent, and a scroll cue is present. The fixed bottom rail still overlaps the next sites-mapped card, though the card can continue below.",
+      "expected": "Map-first layout and mobile stack without overlap/clipping.",
+      "status": "minor",
+      "target_metric": "Raise bottom safe-area or reserve rail height so next card begins below the navigation overlay."
+    },
+    {
+      "slide": "s07 / 1280x720",
+      "observed": "Calculator and KPI summaries are surfaced immediately with clear grouping. At this viewport, fixed nav overlays the calculator's lower inputs and KPI rows; scroll cue is present but cannot reveal covered content until scrolling.",
+      "expected": "No clipped cards or overlaps at supported viewport sizes.",
+      "status": "minor",
+      "target_metric": "Ensure calculator lower rows are not hidden behind the bottom rail at 1280x720."
+    },
+    {
+      "slide": "s09 / 1920x1080",
+      "observed": "Vendor column has more width and labels scan more cleanly than v001; prices, status badges, and totals remain legible. Lower table rows continue beneath the fixed navigation edge.",
+      "expected": "Usable buy list with concise vendor links and no covered table content.",
+      "status": "minor",
+      "target_metric": "Retain widened vendor column; ensure table scroll region/footer clears the fixed rail."
+    },
+    {
+      "slide": "s00 / 1920x1080",
+      "observed": "Warm dark/parchment palette, five summary cards, objective band, color-coded roadmap and verdict hierarchy remain cohesive.",
+      "expected": "Preserve frozen cover hierarchy and avoid pure black/white surfaces.",
+      "status": "pass",
+      "target_metric": "Preserve cover composition, material palette and roadmap links."
+    },
+    {
+      "slide": "s02 / 1920x1080",
+      "observed": "Climate chart is the dominant first-paint evidence with clear species bands and action cards beneath.",
+      "expected": "Primary visual evidence appears before prose; readable chart and legend.",
+      "status": "pass",
+      "target_metric": "Maintain chart scale and legend/species-band distinction."
+    },
+    {
+      "slide": "s03 / 1920x1080",
+      "observed": "Formula and three correction cards lead; lower mentor row remains visually close to bottom rail but desktop full capture reads compactly.",
+      "expected": "Evidence-first formula and legible secondary corrections.",
+      "status": "pass",
+      "target_metric": "Keep formula foremost and correction panels secondary."
+    },
+    {
+      "slide": "s05 / 1920x1080",
+      "observed": "Radial map is immediately visible and prominent with rings, legend, funnel and finder controls; this preserves v001 improvement.",
+      "expected": "Map visible on first paint, with funnel and live finder entry point.",
+      "status": "pass",
+      "target_metric": "Freeze map scale, legend, funnel counts and finder prominence."
+    },
+    {
+      "slide": "s07 / 1920x1080",
+      "observed": "Calculator is fully visible with inputs and KPI rows, fixing v001 desktop continuation concern; the 1280 capture still shows nav overlap.",
+      "expected": "Calculator visible immediately with live inputs and no obscured rows.",
+      "status": "pass",
+      "target_metric": "Keep calculator and KPI grouping unchanged while fixing smaller viewport rail clearance."
+    },
+    {
+      "slide": "s08 / 1920x1080",
+      "observed": "Verdict strip, legal cards, timeline and stop-if guardrails remain orderly with strong value grouping.",
+      "expected": "Clear decision path, legibility and warm palette.",
+      "status": "pass",
+      "target_metric": "Preserve verdict strip and timeline/guardrail split."
+    }
+  ],
+  "freeze_list": [
+    "Warm charcoal ground, parchment evidence surfaces and restrained rust/sage/amber part coding; no pure black or flat white surfaces observed.",
+    "Fraunces-style large editorial headings paired with compact mono metadata and tabular data styling.",
+    "Candidate cover's five-step summary cards, objective band, three-part roadmap and concise verdict strip.",
+    "Slide 05 radial map at first paint with distance rings, legend, funnel counts and visible live lead-finder entry point.",
+    "Slide 07 calculator surfaced alongside cost comparison and scaling ladder; preserve KPI emphasis and interactive input grouping.",
+    "Slide 08 verdict strip and split timeline/stop-guardrail composition.",
+    "Species comparison card system and 4-stage workflow hierarchy on slide 01.",
+    "Widened vendor column and readable link/status/price hierarchy on slide 09."
+  ],
+  "polish_notes": [
+    "v001's mobile s05 eyebrow/metadata wrapping is cleanly improved to a compact single line; the map stays readable and evidence-first.",
+    "Vendor links on s09 are given more column width and scan better than the v001 narrow wrapping, though the table still meets the fixed rail at the bottom of the capture.",
+    "v001 desktop s07 calculator continuation issue is cleanly fixed at 1920x1080; lower controls and KPI rows are visible. However, at 1280x720 the fixed rail still overlays the calculator, and s01 at 1024x768 still has visible lower-card occlusion.",
+    "UX smells report 29 tested interactions, zero dead clicks/offscreen feedback/silent errors, zero console/page errors, zero blocker smells, and 12px minimum type with no computed overflow/clipping across all five sizes. Rendered captures nevertheless show rail occlusion; visual evidence takes precedence for that issue."
+  ],
+  "summary": "Revise: v002 improves the desktop calculator, mobile lead-map header and buy-list vendor column while preserving the warm evidence-first system and prominent map. The fixed bottom navigation still visibly masks lower species content at 1024px and overlaps the calculator/other continuation areas at smaller viewport edges, so the v001 polish request is not fully resolved despite clean UX-smell counts."
+}

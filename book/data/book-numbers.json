@@ -1,0 +1,812 @@
+{
+ "generated": "2026-11-24",
+ "ledger": {
+  "yield": {
+   "value": 1.5,
+   "sources": [
+    "V",
+    "P2"
+   ],
+   "note": "lb per 10-lb bag, first picking only: research gives 1.0-1.4 lb (P2, lion's mane), the video claims ~2 lb (36:01); plan on 1.5 and measure"
+  },
+  "contam": {
+   "value": 0.1,
+   "sources": [],
+   "note": "assumption: share of blocks lost while learning"
+  },
+  "own_block": {
+   "value": 6.32,
+   "sources": [
+    "ORSARE",
+    "WB"
+   ],
+   "note": "materials for one homemade 10-lb bag: 2.77 lb oak pellets at $0.675 (ORSARE) = $1.87, 0.70 lb add-in at $1.25 = $0.88, 0.5 lb seed grain at $5 = $2.50, bag $0.58, steam fuel $0.50"
+  },
+  "rtf_block": {
+   "value": 30.0,
+   "sources": [
+    "ST"
+   ],
+   "note": "cheapest shipped 10-lb ready-to-fruit block found"
+  },
+  "rtf_ship": {
+   "value": 10.0,
+   "sources": [],
+   "note": "assumption: freight per block; no local supplier found"
+  },
+  "chef_price": {
+   "value": 9.0,
+   "sources": [
+    "TERM",
+    "BT"
+   ],
+   "note": "assumption between USDA terminal ~$6/lb and local direct $12/lb; no local wholesale list is published"
+  },
+  "direct_price": {
+   "value": 13.0,
+   "sources": [
+    "BT",
+    "HM"
+   ],
+   "note": "blend of local direct prices: oyster $12, lion's mane $14, chestnut $16"
+  },
+  "pack": {
+   "value": 0.4,
+   "sources": [],
+   "note": "assumption: bags, labels per lb"
+  },
+  "deliver": {
+   "value": 1.0,
+   "sources": [],
+   "note": "assumption: fuel and time cost per lb delivered"
+  },
+  "stall": {
+   "value": 45.0,
+   "sources": [
+    "HFM",
+    "TFM",
+    "CMFM"
+   ],
+   "note": "weekly 10x10 stall at Orenco, Tigard, Cedar Mill"
+  },
+  "market_hours": {
+   "value": 6.0,
+   "sources": [],
+   "note": "assumption: hours per market day incl. setup"
+  },
+  "min_per_lb": {
+   "value": 3.0,
+   "sources": [],
+   "note": "assumption: harvest, grade, pack minutes per lb"
+  },
+  "min_own": {
+   "value": 15.0,
+   "sources": [],
+   "note": "assumption: hands-on minutes to make one block"
+  },
+  "min_rtf": {
+   "value": 5.0,
+   "sources": [],
+   "note": "assumption: minutes to receive, cut and place one bought block"
+  },
+  "fruit_weeks": {
+   "value": 1.5,
+   "sources": [
+    "V"
+   ],
+   "note": "average weeks in the tent (oyster ~1, lion's mane/chestnut ~2; totals 3 and 6 weeks at 25:31)"
+  },
+  "inc_weeks": {
+   "value": 3.0,
+   "sources": [
+    "V"
+   ],
+   "note": "average weeks incubating (assumed split of the 3-6 week totals)"
+  },
+  "per_tent": {
+   "value": 30,
+   "sources": [],
+   "note": "assumption: blocks per Martha-style fruiting rack (5 shelves x 6)"
+  },
+  "per_rack": {
+   "value": 60,
+   "sources": [],
+   "note": "assumption: blocks per incubation rack (5 shelves x 12)"
+  },
+  "per_run": {
+   "value": 8,
+   "sources": [],
+   "note": "assumption: 10-lb blocks per steam-drum run"
+  },
+  "sqft_rack": {
+   "value": 12,
+   "sources": [],
+   "note": "assumption: floor per rack incl. aisle"
+  },
+  "sqft_work": {
+   "value": 100,
+   "sources": [],
+   "note": "assumption: mixing, steaming, packing area"
+  },
+  "cap_sqft": {
+   "value": 600,
+   "sources": [
+    "WCHO"
+   ],
+   "note": "county home-occupation cap: 600 sq ft or 25% of the dwelling, attached garage counts"
+  },
+  "lease_week": {
+   "value": 808.0,
+   "sources": [
+    "V"
+   ],
+   "note": "video's warehouse overhead ~$3,500/month (04:20) / 4.33"
+  },
+  "permit_typeI": {
+   "value": 2188,
+   "sources": [
+    "WCFEE"
+   ],
+   "note": "Type I home occupation fee FY2025-26"
+  },
+  "permit_renew": {
+   "value": 302,
+   "sources": [
+    "WCFEE"
+   ],
+   "note": "annual renewal"
+  },
+  "scale_lic": {
+   "value": 52,
+   "sources": [
+    "WM"
+   ],
+   "note": "ODA scale license, 0-400 lb device, per year"
+  },
+  "pop_msa": {
+   "value": 2512859,
+   "sources": [
+    "POP"
+   ],
+   "note": "Portland MSA 2020"
+  },
+  "pop_us": {
+   "value": 331449281,
+   "sources": [
+    "USPOP"
+   ],
+   "note": "US 2020"
+  },
+  "nass_sales": {
+   "value": 95000000.0,
+   "sources": [
+    "NASS"
+   ],
+   "note": "US specialty mushroom grower sales 2024-25"
+  },
+  "nass_price": {
+   "value": 5.83,
+   "sources": [
+    "NASS"
+   ],
+   "note": "US specialty average grower price per lb"
+  }
+ },
+ "tiers": [
+  {
+   "lb": 8,
+   "blocks": 6,
+   "revenue": 72.0,
+   "bcost": 240.0,
+   "costs": 251.2,
+   "contrib": -179.2,
+   "hours": 0.9,
+   "per_hour": -199.1111111111111,
+   "tents": 1,
+   "racks": 0,
+   "runs": 0,
+   "sqft": 52,
+   "key": "T0",
+   "name": "Grow for ourselves",
+   "when": "Months 0\u20133",
+   "own": false,
+   "chef": 1.0,
+   "lease": false,
+   "blurb": "One tent, bought bags for home use and free chef samples.",
+   "src": [
+    "V"
+   ],
+   "startup": 1089.6200000000001
+  },
+  {
+   "lb": 30,
+   "blocks": 23,
+   "revenue": 330.0,
+   "bcost": 145.36,
+   "costs": 232.36,
+   "contrib": 97.63999999999999,
+   "hours": 13.25,
+   "per_hour": 7.369056603773584,
+   "tents": 2,
+   "racks": 2,
+   "runs": 3,
+   "sqft": 148,
+   "key": "T1",
+   "name": "Small garage farm",
+   "when": "Months 3\u20139",
+   "own": true,
+   "chef": 0.5,
+   "lease": false,
+   "blurb": "Homemade bags, one steam drum. Matches Chesed's Year 1.",
+   "src": [
+    "BWW"
+   ],
+   "startup": 2145.43
+  },
+  {
+   "lb": 80,
+   "blocks": 60,
+   "revenue": 880.0,
+   "bcost": 379.20000000000005,
+   "costs": 536.2,
+   "contrib": 343.79999999999995,
+   "hours": 25.0,
+   "per_hour": 13.751999999999999,
+   "tents": 3,
+   "racks": 3,
+   "runs": 8,
+   "sqft": 172,
+   "key": "T2",
+   "name": "Full garage",
+   "when": "Year 2",
+   "own": true,
+   "chef": 0.5,
+   "lease": false,
+   "blurb": "Two drums, three tents \u2014 still under the 600 sq ft cap.",
+   "src": [
+    "WCHO"
+   ],
+   "startup": 2640.75
+  },
+  {
+   "lb": 135,
+   "blocks": 100,
+   "revenue": 1485.0,
+   "bcost": 632.0,
+   "costs": 1674.0,
+   "contrib": -189.0,
+   "hours": 37.75,
+   "per_hour": -5.006622516556291,
+   "tents": 5,
+   "racks": 5,
+   "runs": 13,
+   "sqft": 220,
+   "key": "T3",
+   "name": "Leased warehouse",
+   "when": "Only after proof",
+   "own": true,
+   "chef": 0.5,
+   "lease": true,
+   "blurb": "Chesed's scale today in a $3,500/month building.",
+   "src": [
+    "V"
+   ],
+   "startup": null
+  }
+ ],
+ "equipment": {
+  "T0": [
+   {
+    "id": "martha-tent",
+    "step": 0,
+    "group": "grow",
+    "item": "Martha-style fruiting tent (4-tier shelf rack + clear PVC cover)",
+    "why": "Mini-greenhouse over shelves keeps humidity high for pinning and fruiting.",
+    "qty": 1,
+    "per": "tents",
+    "price": 42.99,
+    "vendor": "Amazon (Solution4Patio 27x19x63 in)",
+    "url": "https://www.amazon.com/dp/B09F35Q512",
+    "alt_url": "https://www.amazon.com/s?k=4%20tier%20mini%20greenhouse%20clear%20cover",
+    "note": "Budget line was $250/tent incl. humidifier+fan; this split totals ~$96/tent \u2014 upgrade options in notes on each part.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "tent-humidifier",
+    "step": 0,
+    "group": "grow",
+    "item": "Small ultrasonic humidifier",
+    "why": "Keeps RH ~85-95% inside the tent for mushroom pinning.",
+    "qty": 1,
+    "per": "tents",
+    "price": 25.99,
+    "vendor": "Amazon (raydrop 1.7 L)",
+    "url": "https://us.amazon.com/dp/B07XDNNS75",
+    "alt_url": "https://www.amazon.com/s?k=small%20ultrasonic%20cool%20mist%20humidifier",
+    "note": "Add a short silicone tube into the tent for top-up fogging.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "tent-fan-timer",
+    "step": 0,
+    "group": "grow",
+    "item": "Clip fan + digital outlet timer",
+    "why": "Fresh-air exchange (CO2 control) on a schedule without babysitting.",
+    "qty": 1,
+    "per": "tents",
+    "price": 27,
+    "vendor": "Amazon search (6-in clip fan + timer outlet)",
+    "url": "https://www.amazon.com/s?k=6%20inch%20clip%20fan",
+    "alt_url": "https://www.amazon.com/s?k=digital%20outlet%20timer",
+    "note": "Typical ~$15 fan + ~$12 timer; price not confirmed today.",
+    "checked": "unverified"
+   },
+   {
+    "id": "co2-meter",
+    "step": 0,
+    "group": "measure",
+    "item": "CO2 / temperature / humidity meter",
+    "why": "Shows ppm CO2, temp and RH so you learn what your tent is actually doing.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 69.93,
+    "vendor": "Amazon (CO2 air-quality monitor)",
+    "url": "https://www.amazon.com/dp/B08Z376GMF",
+    "alt_url": "https://www.amazon.com/s?k=co2%20meter%20temperature%20humidity",
+    "note": "Under the $120 budget line; NDIR CO2 sensors in this class are \u00b150-100 ppm.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "garage-logger",
+    "step": 0,
+    "group": "measure",
+    "item": "Bluetooth temp/humidity data logger for the garage",
+    "why": "First job: log garage conditions for two weeks before building anything.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 16,
+    "vendor": "Govee H5075",
+    "url": "https://us.govee.com/products/govee-bluetooth-hygrometer-thermometer-h5075",
+    "alt_url": "https://www.amazon.com/s?k=elitech%20rc-4%20data%20logger",
+    "note": "Typical ~$16 (Govee page shown today but price not rendered); Elitech RC-4 (~$25) logs to USB if you want stand-alone.",
+    "checked": "unverified"
+   },
+   {
+    "id": "harvest-trays",
+    "step": 0,
+    "group": "harvest",
+    "item": "Stackable harvest trays/crates",
+    "why": "Carry and store picked mushrooms without crushing them.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 45,
+    "vendor": "Amazon search",
+    "url": "https://www.amazon.com/s?k=stackable%20harvest%20trays",
+    "alt_url": "https://unionjacktools.com/products/5-vented-stackable-harvest-crate-1-pallet-qty-100",
+    "note": "Union Jack crate verified $8.50/crate today but only at a 100-crate pallet ($850); a ~$40-60 small set is the starter buy.",
+    "checked": "unverified"
+   },
+   {
+    "id": "harvest-knife",
+    "step": 0,
+    "group": "harvest",
+    "item": "Curved mushroom/harvest knife",
+    "why": "Clean cuts at the block, less torn caps and fewer crumbs.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 15,
+    "vendor": "Amazon search",
+    "url": "https://www.amazon.com/s?k=mushroom%20harvest%20knife%20curved",
+    "alt_url": "https://opinel.co.nz/products/no-8-mushroom-knife-black-walnut-wooden-gift-box",
+    "note": "Opinel makes the classic; any curved produce knife works.",
+    "checked": "unverified"
+   },
+   {
+    "id": "ntep-scale",
+    "step": 0,
+    "group": "sell",
+    "item": "Legal-for-trade (NTEP) scale, 10 lb x 0.002 lb",
+    "why": "Oregon requires an NTEP-certified scale to sell mushrooms by the pound.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 137,
+    "vendor": "Itin Scales (Tor Rey L-EQ-5/10)",
+    "url": "https://itinscales.com/product/index.cfm?product_id=31345",
+    "alt_url": "https://business.walmart.com/ip/CAS-PD-2Z-30lb-Dual-Range-POS-Interface-Scale-30-lb-x-0-01-lb-NTEP/5298385261",
+    "note": "Tor Rey $137 seen on page today. CAS PD-2Z (30 lb, NTEP) is the roomier alt (price not confirmed). Flag: regular kitchen scales are NOT legal for trade.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "used-fridge",
+    "step": 0,
+    "group": "grow",
+    "item": "Used fridge for cold storage",
+    "why": "Mushrooms shelf-life collapses without 34-38 F storage; a garage fridge fixes that.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 200,
+    "vendor": "Craigslist Portland / Facebook Marketplace",
+    "url": "https://portland.craigslist.org/search/sss?query=refrigerator",
+    "alt_url": "https://www.facebook.com/marketplace/portland/search?query=refrigerator",
+    "note": "Buy used. Typical Portland-area range ~$100-350; no Amazon. Listings change hourly.",
+    "checked": "unverified"
+   },
+   {
+    "id": "packaging-clamshells",
+    "step": 0,
+    "group": "sell",
+    "item": "Mushroom packaging: half-pint paper clamshells, 600/case",
+    "why": "Retail-ready, compostable boxes for farmers-market sales.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 149.99,
+    "vendor": "Good Start Packaging",
+    "url": "https://www.goodstartpackaging.com/half-pint-reversible-paper-clamshell-produce-containers/",
+    "alt_url": "https://www.amazon.com/s?k=8%20oz%20vented%20clamshell%20containers",
+    "note": "$0.25/box verified today. This busts the $80 packaging+labels line \u2014 a small Amazon case of vented plastic clamshells (~$40-60, unverified) stretches the budget.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "product-labels",
+    "step": 0,
+    "group": "sell",
+    "item": "Product labels (Avery 8163 shipping labels, 250)",
+    "why": "Lot/date/price stickers on every package you sell.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 14.74,
+    "vendor": "Avery",
+    "url": "https://www.avery.com/products/labels/8163",
+    "alt_url": "https://www.amazon.com/s?k=avery%208163%20labels",
+    "note": "Verified on avery.com today; print at home with free Avery templates.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "oda-scale-license",
+    "step": 0,
+    "group": "fees",
+    "item": "Oregon ODA scale (device) license \u2014 annual fee",
+    "why": "Oregon requires registering/licensing the scale with ODA Weights & Measures.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 52,
+    "vendor": "Oregon Department of Agriculture",
+    "url": "https://www.oregon.gov/oda/agriculture/Documents/Rulemaking/Oregon_WAM_Budget_Projections.pdf",
+    "alt_url": "https://www.oregon.gov/oda/agriculture/Documents/Rulemaking/final_w%26m_june2026_rules.pdf",
+    "note": "Fee, not a product. $52/yr per plan; PDFs are fee-unreadable and a 2026 fee-increase rulemaking exists \u2014 confirm the current device-license fee before filing.",
+    "checked": "unverified"
+   },
+   {
+    "id": "rtf-blocks",
+    "step": 0,
+    "group": "spawn",
+    "item": "First 10 ready-to-grow bags (one 8-pack + 2 single bags)",
+    "why": "Grow-and-learn phase: fruit bought blocks before making your own bags.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 213.98000000000002,
+    "vendor": "North Spore",
+    "url": "https://northspore.com/products/lions-mane-fruiting-block",
+    "alt_url": "https://boisemushroom.com/index.php/product/5-colonized-mushroom-grow-bags/",
+    "note": "North Spore lion's mane; other kinds from the second link. Check the bag weight before ordering",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "rtf-freight",
+    "step": 0,
+    "group": "spawn",
+    "item": "Shipping for the ready-to-grow bags",
+    "why": "No local seller found; the bags ship from out of state",
+    "qty": 1,
+    "per": "fixed",
+    "price": 80,
+    "vendor": "",
+    "url": "",
+    "alt_url": "",
+    "note": "Our estimate: $60-100",
+    "checked": "unverified"
+   }
+  ],
+  "T1": [
+   {
+    "id": "steel-drum",
+    "step": 1,
+    "group": "sterilize",
+    "item": "55-gal steel drum (steam barrel)",
+    "why": "Cheap atmospheric steam vessel for sterilizing substrate bags (~194 F long steam).",
+    "qty": 1,
+    "per": "drums",
+    "price": 60,
+    "vendor": "Craigslist Portland / used",
+    "url": "https://portland.craigslist.org/search/sss?query=55+gallon+steel+drum",
+    "alt_url": "https://www.gopresto.com/product/presto-23-quart-pressure-canner-01781",
+    "note": "Or skip the drum and burner and buy a pressure canner (Presto 23-qt about $186, All American 925 $500)",
+    "checked": "unverified"
+   },
+   {
+    "id": "propane-burner",
+    "step": 1,
+    "group": "sterilize",
+    "item": "Propane banjo burner",
+    "why": "Brings the drum to a rolling ~194 F steam for 6-12 h pasteurization/sterilization runs.",
+    "qty": 1,
+    "per": "drums",
+    "price": 90,
+    "vendor": "Amazon search (Bayou Classic 16-in banjo)",
+    "url": "https://www.amazon.com/s?k=bayou%20classic%20banjo%20burner%20propane",
+    "alt_url": "https://www.campingworld.com/bayou-classic-banjo-cooker-16-in-116122.html",
+    "note": "Add a simple rack/basket inside the drum (~$20-40 at a restaurant supply) to keep bags off the bottom.",
+    "checked": "unverified"
+   },
+   {
+    "id": "core-probes",
+    "step": 1,
+    "group": "measure",
+    "item": "Leave-in core-temperature probes (ThermoPro TP20 x2)",
+    "why": "Prove the cold center of a drum or bag actually hit temp/hold time.",
+    "qty": 2,
+    "per": "fixed",
+    "price": 32.99,
+    "vendor": "Woot (ThermoPro TP20)",
+    "url": "https://sellout.woot.com/offers/thermopro-tp20-500ft-meat-thermometer-14",
+    "alt_url": "https://www.amazon.com/s?k=thermopro%20tp20%20wireless%20thermometer",
+    "note": "$32.99 seen on Woot today; two units = 2 probe channels for drum + bag core.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "mixing-totes",
+    "step": 1,
+    "group": "substrate",
+    "item": "Mixing totes (66 qt), 2",
+    "why": "Tumble sawdust, hulls, gypsum and water together before bagging.",
+    "qty": 2,
+    "per": "fixed",
+    "price": 16,
+    "vendor": "Walmart search (Sterilite 66 qt)",
+    "url": "https://www.walmart.com/search?q=sterilite+66+quart+tote",
+    "alt_url": "https://www.menards.com/main/storage-organization/storage-totes-bins/storage-totes/sterilite-reg-clearview-latch-trade-66-quart-clear-storage-bin/17571706/p-1444444108846-c-12667.htm",
+    "note": "Typical $14-18 each; price not confirmed today.",
+    "checked": "unverified"
+   },
+   {
+    "id": "bucket-scale",
+    "step": 1,
+    "group": "measure",
+    "item": "Hanging crane scale (660 lb class)",
+    "why": "Weigh dry substrate and water by hanging the tote from it.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 20,
+    "vendor": "Amazon search",
+    "url": "https://www.amazon.com/s?k=digital%20hanging%20crane%20scale",
+    "alt_url": "",
+    "note": "Not legal-for-trade \u2014 internal batching only; selling uses the NTEP scale.",
+    "checked": "unverified"
+   },
+   {
+    "id": "still-air-box",
+    "step": 1,
+    "group": "sterilize",
+    "item": "Still-air box (NocBox)",
+    "why": "Inoculation corner with still air so open bags/spawn dodge mold spores.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 74.99,
+    "vendor": "North Spore",
+    "url": "https://northspore.com/products/nocbox-portable-still-air-box",
+    "alt_url": "https://www.amazon.com/s?k=still%20air%20box%20mushroom",
+    "note": "A cut storage tote does the same job free if budget is tight.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "bag-sealer",
+    "step": 1,
+    "group": "sterilize",
+    "item": "Impulse bag sealer, 12 in",
+    "why": "Heat-seals Unicorn bags after filling and after spawn-up.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 26.99,
+    "vendor": "Amazon",
+    "url": "https://www.amazon.com/dp/B08DG49RMX",
+    "alt_url": "https://www.amazon.com/s?k=12%20inch%20impulse%20sealer",
+    "note": "Buy spare element wires (~$8) with it.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "grow-bags",
+    "step": 1,
+    "group": "substrate",
+    "item": "Filter-patch grow bags (Unicorn XLS-B type, 10-12 lb blocks), 200",
+    "why": "The actual bags you steam, inoculate and fruit.",
+    "qty": 200,
+    "per": "fixed",
+    "price": 0.94,
+    "vendor": "Mushroom Media Online (Unicorn XLS-B 100 ct)",
+    "url": "https://mushroommediaonline.com/special-fruiting-mix/Unicorn-Type-XLS-B-100-Count-p390038230",
+    "alt_url": "https://unicornbags.com",
+    "note": "$93.99/100 verified today but shown SOLD OUT \u2014 restock check needed; manufacturer unicornbags.com sells via distributors. Re-buy as consumed (~200/batch cycle).",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "scale-0.1g",
+    "step": 1,
+    "group": "measure",
+    "item": "0.1 g pocket scale",
+    "why": "Weigh gypsum, supplements and spawn-rate pinch checks.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 11.99,
+    "vendor": "Amazon (Smart Weigh 600 g x 0.1 g)",
+    "url": "https://us.amazon.com/dp/B00GS8LWIW",
+    "alt_url": "https://www.amazon.com/s?k=0.1%20g%20pocket%20scale",
+    "note": "",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "incubation-rack",
+    "step": 1,
+    "group": "grow",
+    "item": "Incubation rack (5-shelf wire shelving)",
+    "why": "Holds ~40-60 bags at stable temp through the 2-3 week spawn run.",
+    "qty": 1,
+    "per": "racks",
+    "price": 49.34,
+    "vendor": "Amazon Basics",
+    "url": "https://us.amazon.com/dp/B071DZHLXH",
+    "alt_url": "https://www.amazon.com/s?k=5%20shelf%20wire%20shelving%20garage",
+    "note": "$49.34 seen in Amazon snippet today (30x14x64.75 in, casters).",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "incubation-heater",
+    "step": 1,
+    "group": "grow",
+    "item": "Small ceramic space heater with thermostat",
+    "why": "Keeps the incubation corner ~70-75 F in a garage winter.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 23.99,
+    "vendor": "Woot (Lasko ceramic)",
+    "url": "https://home.woot.com/offers/lasko-ceramic-adjustable-portable-heater-4",
+    "alt_url": "https://www.amazon.com/s?k=ceramic%20space%20heater%20thermostat",
+    "note": "$23.99 seen on Woot today; garage must stay above freezing for cords/heaters to be safe.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "oak-pellets",
+    "step": 1,
+    "group": "substrate",
+    "item": "Oak sawdust pellets, 40 lb bag",
+    "why": "Base substrate \u2014 100% oak pellets hydrate into clean sawdust blocks.",
+    "qty": 5,
+    "per": "fixed",
+    "price": 24,
+    "vendor": "Bear Mountain 100% oak (BBQ/food-grade)",
+    "url": "https://www.bedbathandbeyond.com/Home-Garden/Bear-Mountain-BBQ-Premium-All-Natural-Oak-Hardwood-Smoker-Pellets-40-Pounds-40-lbs./38263512/product.html",
+    "alt_url": "https://www.acehardware.com/departments/outdoor-living/grills-and-smokers/grilling-chips-and-chunks/F030930",
+    "note": "Oak check: HEATING pellets (Lignetics, ~$7-8/40 lb at Wilco farmstore.com \u2014 page confirmed, price not shown) are pure compressed wood but sold as fuel; BBQ 100%-oak pellets (Bear Mountain/Traeger) are the food-grade pick. Wilco and Coastal Farm & Ranch both carry pellet stock locally. An Oregon farm trial paid $0.60-0.75/lb; my $24/40 lb = $0.60/lb is unverified today (retail pages blocked). ~2 lb pellets per 10-lb bag -> 5 bags covers ~100 blocks.",
+    "checked": "unverified"
+   },
+   {
+    "id": "soy-hull-pellets",
+    "step": 1,
+    "group": "substrate",
+    "item": "Soy hull pellets, 50 lb",
+    "why": "The classic ~50/50 oak + soy-hull masters mix that boosts oyster/lion's mane yields.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 13.5,
+    "vendor": "FeedsForLess",
+    "url": "https://feedsforless.com/products/soy-hulls-ground-fine-bulk",
+    "alt_url": "https://mushroommediaonline.com/special-fruiting-mix/Unicorn-Type-XLS-B-100-Count-p390038230",
+    "note": "$13.50/50 lb verified today ($0.27/lb). MMO organic pellets $189.99/120 lb (~$1.58/lb) verified as the premium alt; wheat bran 120# $179.99 also seen there as the other add-in. Feed stores carry soy hull pellets too.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "gypsum",
+    "step": 1,
+    "group": "substrate",
+    "item": "Gypsum powder, 5 lb (OMRI)",
+    "why": "Conditions the substrate \u2014 minerals, pH nudge, less clumping.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 14,
+    "vendor": "Amazon",
+    "url": "https://www.amazon.com/dp/B09RQDB5H1",
+    "alt_url": "https://www.amazon.com/s?k=gypsum%20powder%205%20lb",
+    "note": "ASIN seen today; price not shown. 5 lb treats many batches (~2-5% of dry mix).",
+    "checked": "unverified"
+   },
+   {
+    "id": "spawn-lions-mane",
+    "step": 1,
+    "group": "spawn",
+    "item": "Grain spawn \u2014 lion's mane, 1 bag",
+    "why": "Your first gourmet crop on homemade blocks.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 34.99,
+    "vendor": "North Spore",
+    "url": "https://northspore.com/products/lions-mane-grain-spawn",
+    "alt_url": "https://www.fieldforest.net",
+    "note": "$34.99 verified in North Spore's live product data today; bag size as listed on page. One bag inoculates roughly 15-25 blocks at 5-10% spawn rate. Field & Forest (WI) is the alt lab.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "spawn-chestnut",
+    "step": 1,
+    "group": "spawn",
+    "item": "Grain spawn \u2014 chestnut (Pholiota adiposa), 1 bag",
+    "why": "Higher-price chef mushroom to test the market.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 34.99,
+    "vendor": "North Spore",
+    "url": "https://northspore.com/products/chestnut-mushroom-grain-spawn",
+    "alt_url": "https://www.fieldforest.net",
+    "note": "Verified today; grows like oysters, fruits in clusters.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "spawn-oyster",
+    "step": 1,
+    "group": "spawn",
+    "item": "Grain spawn \u2014 oyster (pink; pearl also offered), 1 bag",
+    "why": "Fastest, most forgiving beginner mushroom for bag trials.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 34.99,
+    "vendor": "North Spore",
+    "url": "https://northspore.com/products/pink-oyster-mushroom-grain-spawn",
+    "alt_url": "https://www.fieldforest.net",
+    "note": "Pink verified $34.99 today (needs >60 F; dies in garage cold). Pearl is the cold-hardy pick for an unheated garage \u2014 same NS catalog.",
+    "checked": "2026-11-26"
+   },
+   {
+    "id": "bag-labels",
+    "step": 1,
+    "group": "substrate",
+    "item": "Bag labels (Avery 8163, 250)",
+    "why": "Date/species/batch on every bag so failures are traceable.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 14.74,
+    "vendor": "Avery",
+    "url": "https://www.avery.com/products/labels/8163",
+    "alt_url": "https://www.amazon.com/s?k=avery%208163%20labels",
+    "note": "Same label stock as product labels \u2014 one 500-count pack could cover both.",
+    "checked": "2026-11-26"
+   }
+  ],
+  "T2": [
+   {
+    "id": "second-fridge",
+    "step": 2,
+    "group": "grow",
+    "item": "Second used fridge (repeat of used-fridge)",
+    "why": "More cold storage as harvests outgrow one fridge.",
+    "qty": 1,
+    "per": "fixed",
+    "price": 200,
+    "vendor": "Repeat of step-0 id used-fridge",
+    "url": "https://portland.craigslist.org/search/sss?query=refrigerator",
+    "alt_url": null,
+    "note": "Buy used; $100-350 typical range.",
+    "checked": "unverified"
+   }
+  ]
+ },
+ "tam": {
+  "value": 720235.7002548453,
+  "lb_week": 2375.76098513935,
+  "sam25": 119,
+  "sam15": 32,
+  "som": [
+   15,
+   50,
+   7020.0,
+   20800.0
+  ]
+ }
+}

@@ -1,0 +1,309 @@
+{
+  "unit_id": "mushroom-deck",
+  "kind": "screen",
+  "title": "Mushroom Research Demo Visual-First Deck",
+  "slots": [
+    "layout",
+    "visuals",
+    "polish"
+  ],
+  "deliverables": [
+    "book/index.html",
+    "_build/build_book.py",
+    "_build/science_spreads.py",
+    "_build/book.css",
+    "_build/book.js"
+  ],
+  "acceptance": [
+    "Condensed 11-slide visual-first deck (keyframes 00..10) preserving 100% of verified data and interactive tools from the 18-slide baseline",
+    "Zero CSS style.zoom (< 1.0) shrinkage; natural vertical reading rhythm within each spread",
+    "Lead radial map (slide 05) and live unit-economics calculator (slide 08) visible immediately without secondary tab clicks",
+    "All body/label/axis/table text >= 12px computed font size with zero clipped tables or overlapping cards across 1920x1080, 1440x900, 1280x720, 1024x768, and 390x844",
+    "Zero console errors, zero dead clicks, zero broken links (including GitHub blob links for source docs)"
+  ],
+  "provenance": [
+    {
+      "key": "source/data/accounts-scored.json",
+      "state": "LOCKED_REAL_HARD",
+      "source": "source/data/accounts-scored.json",
+      "source_blob_sha256": "5c021e5968077040f63cbd977e9b29ce4fe4cc2c0f2a15a4897ab86df08c4555",
+      "frame_id": "05-leads-radial-map-and-funnel",
+      "container_id": "leads-radial-map",
+      "measurement": 384,
+      "note": "Sanitized NW Portland metro lead dataset (study centroid 45.54, -122.84)"
+    },
+    {
+      "key": "source/data/nw-portland-monthly-normals.csv",
+      "state": "LOCKED_REAL_HARD",
+      "source": "source/data/nw-portland-monthly-normals.csv",
+      "source_blob_sha256": "f3d7a0bc2c7883a370b59e407e85ef5439ccf67a280e6d1c42533e40087cb6b5",
+      "frame_id": "03-garage-climate-fit",
+      "container_id": "climate-band-svg",
+      "measurement": 12,
+      "note": "Open-Meteo 1991-2025 monthly temperature normals for NW Portland metro, OR (12 months)"
+    },
+    {
+      "key": "research/shopping-list.json",
+      "state": "LOCKED_REAL_HARD",
+      "source": "research/shopping-list.json",
+      "source_blob_sha256": "3da725b3383c9de0913d326deb5a707596739b36cb1d654ff2dddc2b5adfd77b",
+      "frame_id": "10-shopping-list-and-sources",
+      "container_id": "buylist-table",
+      "measurement": 36,
+      "note": "Verified starter equipment and consumable pricing by phase"
+    },
+    {
+      "key": "05-budget-and-unit-economics.xlsx",
+      "state": "LOCKED_REAL_HARD",
+      "source": "05-budget-and-unit-economics.xlsx",
+      "source_blob_sha256": "aed38f665fd580a974624b10793aacc8fd5f8e9b4203b4871d77e3bddc1801d5",
+      "frame_id": "08-unit-economics-and-live-calculator",
+      "container_id": "economics-calculator",
+      "measurement": 17879,
+      "note": "Verified unit economics workbook passing _build/check_workbooks.py"
+    },
+    {
+      "key": "01-model-packet/captures/baseline-s00-1920.webp",
+      "state": "LOCKED_REAL_HARD",
+      "source": "units/mushroom-deck/01-model-packet/captures/baseline-s00-1920.webp",
+      "photo_ref": "captures/baseline-s00-1920.webp",
+      "source_blob_sha256": "74bad8e884e0889d3e7c35f9693e55cf79d758275f58f727cab6445d80af2762",
+      "frame_id": "00-cover-and-verdict",
+      "container_id": "spread-cover",
+      "dimensions": {
+        "width_px": 1920,
+        "height_px": 1080
+      },
+      "note": "Lossless VP8L 1920x1080 baseline capture of Cover spread"
+    },
+    {
+      "key": "01-model-packet/captures/baseline-s02-1920.webp",
+      "state": "LOCKED_REAL_HARD",
+      "source": "units/mushroom-deck/01-model-packet/captures/baseline-s02-1920.webp",
+      "photo_ref": "captures/baseline-s02-1920.webp",
+      "source_blob_sha256": "62b68dd5b9a8b4b918a3ac9b8767f1feada433770b7177e36ebcc24e11ad5f58",
+      "frame_id": "05-leads-radial-map-and-funnel",
+      "container_id": "spread-leads-baseline",
+      "dimensions": {
+        "width_px": 1920,
+        "height_px": 1080
+      },
+      "note": "Lossless VP8L 1920x1080 baseline capture showing tab-hidden map issue"
+    },
+    {
+      "key": "01-model-packet/captures/baseline-s10-1920.webp",
+      "state": "LOCKED_REAL_HARD",
+      "source": "units/mushroom-deck/01-model-packet/captures/baseline-s10-1920.webp",
+      "photo_ref": "captures/baseline-s10-1920.webp",
+      "source_blob_sha256": "27da4166faf76d6f986cf81f8c2567af7454ff02d5fce11cb94ed02356e84f81",
+      "frame_id": "08-unit-economics-and-live-calculator",
+      "container_id": "spread-money-baseline",
+      "dimensions": {
+        "width_px": 1920,
+        "height_px": 1080
+      },
+      "note": "Lossless VP8L 1920x1080 baseline capture showing tab-hidden calculator issue"
+    },
+    {
+      "key": "01-model-packet/rung1-wireframe.svg",
+      "state": "DERIVED_DETERMINISTIC",
+      "source": "units/mushroom-deck/01-model-packet/rung1-wireframe.svg",
+      "note": "Monochrome orthographic layout schematic for condensed 11-slide visual-first deck"
+    }
+  ],
+  "consolidation_map": [
+    {
+      "target": "00-cover-and-verdict",
+      "sources": [
+        "s00"
+      ],
+      "layout": "hero-slab-plus-3col-roadmap"
+    },
+    {
+      "target": "01-species-selection",
+      "sources": [
+        "s08"
+      ],
+      "layout": "5-card-species-grid"
+    },
+    {
+      "target": "02-process-and-substrate-recipe",
+      "sources": [
+        "sci4",
+        "sci1",
+        "sci2"
+      ],
+      "layout": "2col-workflow-and-recipe-evidence"
+    },
+    {
+      "target": "03-garage-climate-fit",
+      "sources": [
+        "s09"
+      ],
+      "layout": "full-width-climate-svg-plus-3col-actions"
+    },
+    {
+      "target": "04-market-size-and-competition",
+      "sources": [
+        "s05",
+        "s06"
+      ],
+      "layout": "kpi-strip-plus-7-grower-matrix"
+    },
+    {
+      "target": "05-leads-radial-map-and-funnel",
+      "sources": [
+        "s02"
+      ],
+      "layout": "2col-radial-map-primary-and-funnel"
+    },
+    {
+      "target": "06-interactive-lead-finder",
+      "sources": [
+        "s04"
+      ],
+      "layout": "filter-bar-plus-live-table"
+    },
+    {
+      "target": "07-farmers-markets-comparison",
+      "sources": [
+        "s07"
+      ],
+      "layout": "2col-open-markets-and-all-9-table"
+    },
+    {
+      "target": "08-unit-economics-and-live-calculator",
+      "sources": [
+        "s10",
+        "s12"
+      ],
+      "layout": "2col-steps-waterfall-and-live-calc"
+    },
+    {
+      "target": "09-rules-mentors-and-90-day-plan",
+      "sources": [
+        "s13",
+        "s14",
+        "sci3"
+      ],
+      "layout": "3col-rules-mentors-and-90d-roadmap"
+    },
+    {
+      "target": "10-shopping-list-and-sources",
+      "sources": [
+        "s16",
+        "s15-0"
+      ],
+      "layout": "2col-scalable-buylist-and-searchable-sources"
+    }
+  ],
+  "regions": {
+    "chrome": [
+      {
+        "id": "progress-rail",
+        "selector": ".rail > #rail",
+        "role": "slide progress bar"
+      },
+      {
+        "id": "top-bar",
+        "selector": "header.bar",
+        "role": "title mark and live slide counter #where"
+      },
+      {
+        "id": "bottom-strip",
+        "selector": "nav.strip",
+        "role": "ordered 00..10 slide jump links plus #prev and #next buttons"
+      },
+      {
+        "id": "keyboard-nav",
+        "selector": "document",
+        "role": "ArrowLeft/ArrowRight/PageUp/PageDown/Home/End navigation"
+      }
+    ],
+    "live_slots": [
+      {
+        "id": "roadmap-links",
+        "slide": "00-cover-and-verdict",
+        "selector": "[data-go]",
+        "controls": [
+          "part-1 links",
+          "part-2 links",
+          "part-3 links"
+        ],
+        "behavior": "smooth scroll/jump to target spread without page reload"
+      },
+      {
+        "id": "view-tabs",
+        "slide": "multi",
+        "selector": ".vbtn[data-view][data-key]",
+        "controls": [
+          "optional secondary detail views only (never hiding primary map or calculator)"
+        ],
+        "behavior": "toggle aria-selected and matching .vpane[hidden]"
+      },
+      {
+        "id": "lead-finder",
+        "slide": "06-interactive-lead-finder",
+        "selector": "#finder",
+        "controls": [
+          "[data-f=\"t\"] tier",
+          "[data-f=\"m\"] max distance",
+          "[data-f=\"k\"] business kind",
+          "[data-f=\"q\"] keyword search"
+        ],
+        "outputs": [
+          ".fcount live match counter",
+          "#finder tbody filtered rows with external links"
+        ]
+      },
+      {
+        "id": "economics-calculator",
+        "slide": "08-unit-economics-and-live-calculator",
+        "selector": "#calc",
+        "controls": [
+          "#i-lb",
+          "#i-own",
+          "#i-chef",
+          "#i-cp",
+          "#i-dp",
+          "#i-y",
+          "#i-rtf",
+          "#i-lease"
+        ],
+        "outputs": [
+          "#o-lb",
+          "#o-chef",
+          "#calc-out (9 live KPI rows: bags, sales, costs, weekly net, annual net, hours, $/hr, tents/racks/runs, sq ft)"
+        ]
+      },
+      {
+        "id": "shopping-buylist",
+        "slide": "10-shopping-list-and-sources",
+        "selector": "[data-buylist]",
+        "controls": [
+          "[data-bstep] cumulative phase selector",
+          "[data-bscale] per-unit tent/bag scalers"
+        ],
+        "outputs": [
+          ".fcount item count",
+          ".btotals phase subtotals + grand total",
+          "tbody itemized vendor links"
+        ]
+      },
+      {
+        "id": "sources-and-citations",
+        "slide": "10-shopping-list-and-sources",
+        "selector": ".srcf",
+        "controls": [
+          "[data-sf=\"t\"] source category filter",
+          "[data-sf=\"q\"] source search",
+          "a[href^=\"#src-\"] inline citation jumps across all slides"
+        ],
+        "outputs": [
+          ".srcf .fcount visible citation count",
+          "reset filters and focus target #src-* entry on citation click"
+        ]
+      }
+    ]
+  }
+}

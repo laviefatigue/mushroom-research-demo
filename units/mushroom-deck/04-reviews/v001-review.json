@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.0",
+  "unit_id": "mushroom-deck",
+  "rev": "v001",
+  "blind": true,
+  "reviewer_route": "codex/gpt-6-luna",
+  "reviewer_sighted": true,
+  "reviewer_session_id": "rev-v001-codex",
+  "reviewed_at": "2026-12-30T00:31:57.639Z",
+  "verdict": "revise",
+  "sighted_asset_sha256s": {
+    "visual-survey-v001.webp": "52dc9fb80897ebfe153fe1e4796b1e93b7f3ba658a8454ae2df0817d45c72e55",
+    "slides/s00-1920.webp": "1f74e5f50bb10097e743e1e43fe2c58b3ed06843b9efe94322d57e8087e8cf04",
+    "slides/s01-1920.webp": "222c480890b47aed58fe5a952a0968874d5ea877f2489019304294b562a8f19c",
+    "slides/s03-1920.webp": "7bef4ee9b0ecaacd13d65b810bb95436797d469890251a7c2b04c44a6cf6a62b",
+    "slides/s05-1920.webp": "10cb0aaa50336de30a3f04e8f80aed1fe83c6b61ba0d0189e363295dc503f559",
+    "slides/s07-1920.webp": "a8f25826a53c6081a901a9243fd95cf86e8e6ce0b29d16b1d611f6c813cda1b8",
+    "slides/s08-1920.webp": "3de03b5c10e89ccd740f9db476518254a87af9d08769fc60f6e5c44da3f76dcb",
+    "slides/s09-1920.webp": "9f61e4e4912bd580dac0764b4e3ac0a3250668023c27764e17910ff643582d05",
+    "responsive/s01-1024.webp": "3307d49572f5564bc3bbe7a9fac22c5eb30a48739c930a1e73849edaf65144c2",
+    "responsive/s05-390.webp": "6f167ce906dc79ece649dddd39c4ceac72770f0d779f490929a22d429e79ac84"
+  },
+  "structural_bans_check": {
+    "no_pure_black_or_flat_white": true,
+    "no_style_zoom_shrinkage": true,
+    "visuals_before_prose": true,
+    "legible_typography_and_responsive": false,
+    "zero_console_errors_and_dead_clicks": true
+  },
+  "observed_vs_expected": [
+    {
+      "slide": "s00",
+      "observed": "The condensed cover gives a clear five-card executive summary, warm parchment objective band, three color-coded parts and direct roadmap links; compared with baseline it makes the structure scannable and removes much of the text-heavy old chrome. Strong blank lower field remains but reads as intentional breathing room.",
+      "expected": "Visual-first, warm archival dossier; three-part roadmap, concise verdict, no pure black/white or zoom shrinkage.",
+      "status": "pass",
+      "target_metric": "Keep summary cards, parchment objective band, part color coding and roadmap hierarchy unchanged."
+    },
+    {
+      "slide": "s01",
+      "observed": "Five species cards and four-stage workflow are visually coherent and well grouped on desktop. At 1024x768 the first row is three columns and lower cards extend behind the fixed bottom navigation; the second row is visibly cut at the viewport boundary with only partial lion's-mane/chestnut content visible. This is a real occlusion/continuation cue issue, not necessarily document clipping.",
+      "expected": "Natural responsive reflow with no clipped/overlapped content; all cards readable at 1024x768.",
+      "status": "minor",
+      "target_metric": "At 1024x768, ensure fixed navigation does not cover card content; add bottom safe-area/padding or stronger scroll cue so lower-row content is not masked."
+    },
+    {
+      "slide": "s03",
+      "observed": "The formula and three correction panels establish a useful visual hierarchy, but the page is very information-dense: large formula block, three dense correction columns, citations and a further row starting immediately under the fixed navigation. Bottom row is partially occluded in this viewport.",
+      "expected": "Primary visual evidence first, concise supporting prose, readable without overlap at 1920x1080.",
+      "status": "minor",
+      "target_metric": "Keep formula visible; keep all lower content clear of fixed nav and consider pruning/reflowing secondary correction prose if first-screen scan remains dense."
+    },
+    {
+      "slide": "s05",
+      "observed": "The radial map is now immediate and prominent, visibly fixing baseline's tab-hidden map. Funnel and lead counts are clear, with the finder controls visible below. At 390px the map remains readable, but the title metadata wraps awkwardly across three lines and the fixed nav covers the beginning of the sites-mapped card at the bottom.",
+      "expected": "Map visible on first paint, useful legends and funnel, narrow viewport stack with no overlap/clipping.",
+      "status": "minor",
+      "target_metric": "Preserve map scale and funnel; compact mobile metadata line and ensure bottom cards clear fixed navigation with sufficient scroll padding."
+    },
+    {
+      "slide": "s07",
+      "observed": "Homemade-vs-bought bar comparison, four-step ladder and live calculator are surfaced together, materially better than baseline's hidden calculator. At the 1080px capture the calculator continues below the fixed navigation and its lower KPI rows are hidden until scroll.",
+      "expected": "Calculator visible immediately; no clipped tables/cards; natural vertical reading rhythm.",
+      "status": "minor",
+      "target_metric": "Keep calculator inputs and headline KPIs above fold; ensure fixed nav overlays no calculator rows and add clear scroll continuation affordance."
+    },
+    {
+      "slide": "s08",
+      "observed": "The legal/market cards, parchment verdict strip, milestone timeline and stop-if panel are orderly and readable. Strong hierarchy; moderate text load but clearly segmented.",
+      "expected": "Concise decision path with strong grouping and legibility.",
+      "status": "pass",
+      "target_metric": "Freeze three-column legal summary, verdict strip, timeline/guardrail split and warm palette."
+    },
+    {
+      "slide": "s09",
+      "observed": "Starter cart is a clear interactive table with cumulative totals and vendor links. Row descriptions are prose-heavy and the vendor column is narrow, causing several links to wrap into multiple lines; table fills a substantial width but leaves much of the lower canvas empty at desktop.",
+      "expected": "Scalable buy list with legible rows, concise rationale and usable vendor links.",
+      "status": "minor",
+      "target_metric": "Consider widening vendor column or shortening link labels; keep checked/price-not-confirmed badges and totals hierarchy."
+    },
+    {
+      "slide": "baseline comparison",
+      "observed": "Baseline cover and money spread use a narrower centered column with large unused sides and old 17-slide rail. Baseline lead screen places prose/table ahead of the map behind a tab. Candidate improves scan hierarchy and surfaces the map/calculator, while keeping the warm dark/parchment editorial identity.",
+      "expected": "Candidate should preserve world tokens while making evidence immediately visible and reducing dense legacy chrome.",
+      "status": "pass",
+      "target_metric": "Maintain visible evidence-first map/calculator, 10-slide rail and warm material palette."
+    }
+  ],
+  "freeze_list": [
+    "Warm charcoal ground, parchment evidence surfaces and restrained rust/sage/amber part coding; no pure black or flat white surfaces observed.",
+    "Fraunces-style large editorial headings paired with compact mono metadata and tabular data styling.",
+    "Candidate cover's five-step summary cards, objective band, three-part roadmap and concise verdict strip.",
+    "Slide 05 radial map at first paint with distance rings, legend, funnel counts and visible live lead-finder entry point.",
+    "Slide 07 calculator surfaced alongside cost comparison and scaling ladder; preserve KPI emphasis and interactive input grouping.",
+    "Slide 08 verdict strip and split timeline/stop-guardrail composition.",
+    "Species comparison card system and 4-stage workflow hierarchy on slide 01."
+  ],
+  "polish_notes": [
+    "Revise responsive bottom-safe spacing: the fixed bottom rail visibly masks lower content in the 1024x768 species capture and the 390x844 lead-map capture; similar continuation overlap appears in desktop s03/s07 at viewport bottom. This is the strongest remaining visual friction.",
+    "On mobile s05, tighten the multi-line section metadata/header so it consumes less vertical space before the map; retain readable type rather than shrinking below the 12px floor.",
+    "On s09, shorten vendor link display strings or allocate the vendor column more width; several wrap to 2–3 lines and interrupt quick row scanning.",
+    "The candidate deck is visually dense despite improved hierarchy; the s03 correction panels and s09 item explanations should stay secondary to the key data and not grow further.",
+    "UX smells report 28/28 interactions, zero dead clicks/offscreen feedback/silent errors, zero console/page errors, and 12px minimum type at 1920, 1024, and 390. This supports interaction claims, but does not negate the directly visible fixed-rail occlusion in captures; the 1440 and 1280 responsive states were not included in the supplied layout_checks summary."
+  ],
+  "summary": "Revise before freeze: the visual system is cohesive, evidence-first, and substantially improves the baseline by exposing the radial map and live calculator immediately. The remaining issue is fixed bottom-navigation occlusion/ambiguous continuation at narrow and viewport-edge captures, with minor mobile metadata wrapping and dense vendor links; no console/dead-click blockers are indicated by the supplied UX log."
+}

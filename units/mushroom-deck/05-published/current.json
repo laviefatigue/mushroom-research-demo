@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "mushroom-deck",
+  "active_rev": "v003",
+  "active_manifest": "05-published/v003/manifest.json",
+  "updated_at": "2026-12-30T04:18:46.605Z",
+  "history": [
+    {
+      "rev": "v003",
+      "manifest": "05-published/v003/manifest.json",
+      "asset": "05-published/v003/index.html",
+      "asset_sha256": "6df26e723e5c9b7e58996740ed12f130a1de6aeb63712c39cb71c7ff3bb0353e",
+      "commit_sha": "7813190",
+      "published_at": "2026-12-30T04:18:46.605Z"
+    }
+  ]
+}

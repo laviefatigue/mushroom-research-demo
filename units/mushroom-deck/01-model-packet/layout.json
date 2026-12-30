@@ -1,0 +1,27 @@
+{
+  "unit_id": "mushroom-deck",
+  "camera_locked": true,
+  "axis_locked": true,
+  "mode": "fixed-backdrop",
+  "viewport_matrix": [
+    "1920x1080",
+    "1440x900",
+    "1280x720",
+    "1024x768",
+    "390x844"
+  ],
+  "keyframes": [
+    "00-cover-and-verdict",
+    "01-species-selection",
+    "02-process-and-substrate-recipe",
+    "03-garage-climate-fit",
+    "04-market-size-and-competition",
+    "05-leads-radial-map-and-funnel",
+    "06-interactive-lead-finder",
+    "07-farmers-markets-comparison",
+    "08-unit-economics-and-live-calculator",
+    "09-rules-mentors-and-90-day-plan",
+    "10-shopping-list-and-sources"
+  ],
+  "notes": "Condensed 11-slide visual-first deck (consolidated from 18 baseline spreads). Primary visuals (25 km radial lead map on 05, live calculator on 08, climate band chart on 03) render visible on first paint with zero style.zoom compression."
+}

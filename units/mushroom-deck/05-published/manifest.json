@@ -1,0 +1,31 @@
+{
+  "unit_id": "mushroom-deck",
+  "kind": "screen",
+  "asset": "05-published/index.html",
+  "asset_sha256": "6df26e723e5c9b7e58996740ed12f130a1de6aeb63712c39cb71c7ff3bb0353e",
+  "daily_asset_path": "index.html",
+  "commit_sha": "7813190",
+  "source_rev": "v003",
+  "companions": [
+    {
+      "asset": "05-published/visual-survey-v003.webp",
+      "asset_sha256": "7a55acfc9cba2885a1019d022ca0e66350045737fb2ee0a07fc5f28582fe4a72",
+      "role": "visual-survey"
+    },
+    {
+      "asset": "05-published/s00-1920.webp",
+      "asset_sha256": "389ca14fea9950b5eacf4131f6460117f34ead8cdba0cb225f8a091d77a43d3f",
+      "role": "hero-cover"
+    },
+    {
+      "asset": "05-published/s03-1920.webp",
+      "asset_sha256": "2312481101c73b5aa5e90b96b2f63465ba1096a213d9d0b259cf05c6b6547123",
+      "role": "hero-corrections"
+    },
+    {
+      "asset": "05-published/s05-1920.webp",
+      "asset_sha256": "320894c03115b8f4fb624c58f44162de09d37244c18784d9a21008fea77a75fb",
+      "role": "hero-map"
+    }
+  ]
+}

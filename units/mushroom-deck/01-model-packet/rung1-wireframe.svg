@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" fill="none" stroke="#000000">
+  <title>Mushroom Research Demo — Rung 1 Monochrome Wireframe (11-Slide Visual-First Grid)</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #000000; stroke: none; }
+    .h1 { font-size: 16px; font-weight: 700; }
+    .h2 { font-size: 12px; font-weight: 700; }
+    .lbl { font-size: 10px; }
+    .box { stroke: #000000; stroke-width: 1.5; fill: none; }
+    .sub { stroke: #000000; stroke-width: 1; fill: none; }
+    .dash { stroke: #000000; stroke-width: 1; stroke-dasharray: 4 3; fill: none; }
+  </style>
+
+  <!-- Outer Sheet Frame -->
+  <rect x="16" y="16" width="1568" height="1008" class="box"/>
+  <line x1="16" y1="64" x2="1584" y2="64" class="box"/>
+  <text x="32" y="46" class="h1">RUNG 1 WIREFRAME — MUSHROOM-DECK (11 CONDENSED VISUAL-FIRST SPREADS · 00..10)</text>
+  <text x="1160" y="46" class="lbl">NO ZOOM SHRINKAGE · PRIMARY VISUALS VISIBLE ON LOAD · MIN 12PX</text>
+
+  <!-- ROW 1: Slides 00..03 -->
+  <!-- 00 Cover & Verdict -->
+  <g transform="translate(32, 84)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">00 · COVER &amp; VERDICT (from s00)</text>
+    <rect x="12" y="34" width="344" height="32" class="sub"/>
+    <text x="20" y="54" class="lbl">H1 DISPLAY HEADLINE</text>
+    <rect x="12" y="74" width="344" height="58" class="sub"/>
+    <line x1="126" y1="74" x2="126" y2="132" class="dash"/>
+    <line x1="242" y1="74" x2="242" y2="132" class="dash"/>
+    <text x="20" y="106" class="lbl">GOAL | WHY | 90-DAY ASK (PARCHMENT SLAB)</text>
+    <rect x="12" y="140" width="110" height="72" class="sub"/>
+    <rect x="129" y="140" width="110" height="72" class="sub"/>
+    <rect x="246" y="140" width="110" height="72" class="sub"/>
+    <text x="20" y="180" class="lbl">PART 1 [data-go]</text>
+    <text x="137" y="180" class="lbl">PART 2 [data-go]</text>
+    <text x="254" y="180" class="lbl">PART 3 [data-go]</text>
+    <rect x="12" y="220" width="344" height="38" class="sub"/>
+    <text x="20" y="243" class="lbl">SHORT ANSWER VERDICT CALLOUT</text>
+  </g>
+
+  <!-- 01 Species -->
+  <g transform="translate(420, 84)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">01 · WHICH MUSHROOMS (from s08)</text>
+    <rect x="12" y="34" width="108" height="94" class="sub"/>
+    <rect x="130" y="34" width="108" height="94" class="sub"/>
+    <rect x="248" y="34" width="108" height="94" class="sub"/>
+    <rect x="12" y="136" width="166" height="84" class="sub"/>
+    <rect x="190" y="136" width="166" height="84" class="sub"/>
+    <text x="20" y="84" class="lbl">BLUE OYSTER</text>
+    <text x="138" y="84" class="lbl">PEARL OYSTER</text>
+    <text x="256" y="84" class="lbl">PINK/GOLDEN</text>
+    <text x="20" y="182" class="lbl">LION'S MANE (LEAD)</text>
+    <text x="198" y="182" class="lbl">CHESTNUT (TOP $/LB)</text>
+    <rect x="12" y="228" width="344" height="30" class="dash"/>
+    <text x="20" y="247" class="lbl">RECOMMENDED PAIR FOOTER BAR</text>
+  </g>
+
+  <!-- 02 Process & Bag Recipe -->
+  <g transform="translate(808, 84)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">02 · PROCESS &amp; RECIPE (sci4+sci1+sci2)</text>
+    <rect x="12" y="34" width="344" height="62" class="sub"/>
+    <line x1="98" y1="34" x2="98" y2="96" class="dash"/>
+    <line x1="184" y1="34" x2="184" y2="96" class="dash"/>
+    <line x1="270" y1="34" x2="270" y2="96" class="dash"/>
+    <text x="20" y="68" class="lbl">1.MIX -> 2.STEAM -> 3.INCUBATE -> 4.FRUIT</text>
+    <rect x="12" y="106" width="166" height="152" class="sub"/>
+    <rect x="190" y="106" width="166" height="152" class="sub"/>
+    <rect x="22" y="140" width="146" height="22" class="dash"/>
+    <text x="22" y="128" class="lbl">BAG RECIPE BAR (50/50)</text>
+    <text x="22" y="186" class="lbl">H2O 60% · SPAWN 5%</text>
+    <text x="200" y="128" class="lbl">LITERATURE EVIDENCE</text>
+    <text x="200" y="156" class="lbl">- BE YIELD RANGE</text>
+    <text x="200" y="180" class="lbl">- STEAM TIME CHECK</text>
+    <text x="200" y="204" class="lbl">- CONTAM BENCHMARK</text>
+  </g>
+
+  <!-- 03 Garage Climate Fit -->
+  <g transform="translate(1196, 84)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">03 · GARAGE CLIMATE FIT (from s09)</text>
+    <rect x="12" y="34" width="344" height="148" class="sub"/>
+    <line x1="26" y1="158" x2="344" y2="158" class="sub"/>
+    <line x1="26" y1="50" x2="26" y2="158" class="sub"/>
+    <polyline points="26,136 80,126 140,98 200,72 260,82 320,128 344,138" class="sub"/>
+    <rect x="26" y="88" width="318" height="36" class="dash"/>
+    <text x="34" y="64" class="lbl">12-MONTH TEMP CURVE + FRUITING BAND</text>
+    <rect x="12" y="192" width="108" height="66" class="sub"/>
+    <rect x="130" y="192" width="108" height="66" class="sub"/>
+    <rect x="248" y="192" width="108" height="66" class="sub"/>
+    <text x="20" y="228" class="lbl">WINTER HEAT</text>
+    <text x="138" y="228" class="lbl">SPRING/FALL</text>
+    <text x="256" y="228" class="lbl">SUMMER COOL</text>
+  </g>
+
+  <!-- ROW 2: Slides 04..07 -->
+  <!-- 04 Market Size & Competition -->
+  <g transform="translate(32, 374)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">04 · MARKET &amp; COMPETITION (s05+s06)</text>
+    <rect x="12" y="34" width="108" height="58" class="sub"/>
+    <rect x="130" y="34" width="108" height="58" class="sub"/>
+    <rect x="248" y="34" width="108" height="58" class="sub"/>
+    <text x="20" y="66" class="lbl">KPI 1: $12-16</text>
+    <text x="138" y="66" class="lbl">KPI 2: 7 FARMS</text>
+    <text x="256" y="66" class="lbl">KPI 3: GAP</text>
+    <rect x="12" y="102" width="344" height="156" class="sub"/>
+    <line x1="12" y1="126" x2="356" y2="126" class="sub"/>
+    <line x1="12" y1="158" x2="356" y2="158" class="dash"/>
+    <line x1="12" y1="190" x2="356" y2="190" class="dash"/>
+    <line x1="12" y1="222" x2="356" y2="222" class="dash"/>
+    <text x="20" y="118" class="lbl">7 PORTLAND GROWERS SPECIES MATRIX</text>
+  </g>
+
+  <!-- 05 Leads Radial Map & Funnel (VISUAL-FIRST) -->
+  <g transform="translate(420, 374)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">05 · WHERE LEADS ARE (s02 VISUAL-FIRST)</text>
+    <!-- Primary Map Visible Directly -->
+    <rect x="12" y="34" width="186" height="224" class="sub"/>
+    <circle cx="105" cy="146" r="78" class="dash"/>
+    <circle cx="105" cy="146" r="48" class="dash"/>
+    <circle cx="105" cy="146" r="20" class="sub"/>
+    <line x1="27" y1="146" x2="183" y2="146" class="dash"/>
+    <line x1="105" y1="68" x2="105" y2="224" class="dash"/>
+    <text x="20" y="50" class="lbl">25 KM RADIAL MAP (NO TAB!)</text>
+    <!-- Funnel + Tier Table on Right -->
+    <rect x="208" y="34" width="148" height="114" class="sub"/>
+    <rect x="216" y="56" width="130" height="12" class="sub"/>
+    <rect x="216" y="74" width="102" height="12" class="sub"/>
+    <rect x="216" y="92" width="76" height="12" class="sub"/>
+    <rect x="216" y="110" width="44" height="12" class="sub"/>
+    <text x="216" y="48" class="lbl">5,080 -> 39 FUNNEL</text>
+    <rect x="208" y="156" width="148" height="102" class="sub"/>
+    <text x="216" y="176" class="lbl">TIER A/B/C/D COUNTS</text>
+    <text x="216" y="198" class="lbl">+ MINIMUMS NOTE</text>
+  </g>
+
+  <!-- 06 Interactive Lead Finder -->
+  <g transform="translate(808, 374)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">06 · LEAD FINDER (#finder · from s04)</text>
+    <rect x="12" y="34" width="78" height="28" class="sub"/>
+    <rect x="96" y="34" width="78" height="28" class="sub"/>
+    <rect x="180" y="34" width="78" height="28" class="sub"/>
+    <rect x="264" y="34" width="92" height="28" class="sub"/>
+    <text x="18" y="52" class="lbl">TIER</text>
+    <text x="102" y="52" class="lbl">MILES</text>
+    <text x="186" y="52" class="lbl">KIND</text>
+    <text x="270" y="52" class="lbl">SEARCH</text>
+    <rect x="12" y="70" width="344" height="188" class="sub"/>
+    <line x1="12" y1="94" x2="356" y2="94" class="sub"/>
+    <line x1="12" y1="126" x2="356" y2="126" class="dash"/>
+    <line x1="12" y1="158" x2="356" y2="158" class="dash"/>
+    <line x1="12" y1="190" x2="356" y2="190" class="dash"/>
+    <line x1="12" y1="222" x2="356" y2="222" class="dash"/>
+    <text x="20" y="86" class="lbl">DIST | BUSINESS + TIER | LOCAL QUOTE | MENU CLUE</text>
+  </g>
+
+  <!-- 07 Farmers Markets -->
+  <g transform="translate(1196, 374)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">07 · FARMERS MARKETS (from s07)</text>
+    <rect x="12" y="34" width="166" height="224" class="sub"/>
+    <rect x="20" y="54" width="150" height="44" class="dash"/>
+    <rect x="20" y="104" width="150" height="44" class="dash"/>
+    <rect x="20" y="154" width="150" height="44" class="dash"/>
+    <rect x="20" y="204" width="150" height="44" class="dash"/>
+    <text x="20" y="48" class="lbl">OPEN TO US (4 CARDS)</text>
+    <rect x="190" y="34" width="166" height="224" class="sub"/>
+    <line x1="190" y1="58" x2="356" y2="58" class="sub"/>
+    <line x1="190" y1="98" x2="356" y2="98" class="dash"/>
+    <line x1="190" y1="138" x2="356" y2="138" class="dash"/>
+    <line x1="190" y1="178" x2="356" y2="178" class="dash"/>
+    <line x1="190" y1="218" x2="356" y2="218" class="dash"/>
+    <text x="198" y="50" class="lbl">ALL 9 COMPARED TABLE</text>
+  </g>
+
+  <!-- ROW 3: Slides 08..10 + Global Chrome Spec -->
+  <!-- 08 Money & Live Calculator (VISUAL-FIRST) -->
+  <g transform="translate(32, 664)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">08 · MONEY &amp; LIVE CALC (s10+s12)</text>
+    <rect x="12" y="34" width="170" height="118" class="sub"/>
+    <text x="20" y="50" class="lbl">4-STEP SCALE TABLE (0..3)</text>
+    <rect x="12" y="160" width="170" height="98" class="sub"/>
+    <text x="20" y="176" class="lbl">$/LB COST WATERFALL</text>
+    <!-- Live Calculator Promoted Side-by-Side -->
+    <rect x="192" y="34" width="164" height="224" class="sub"/>
+    <text x="200" y="50" class="lbl">LIVE #calc (NO TAB!)</text>
+    <rect x="200" y="60" width="148" height="86" class="dash"/>
+    <text x="208" y="84" class="lbl">SLIDERS &amp; SELECTS</text>
+    <text x="208" y="102" class="lbl">#i-lb #i-own #i-chef</text>
+    <text x="208" y="120" class="lbl">#i-cp #i-dp #i-y ...</text>
+    <rect x="200" y="154" width="148" height="96" class="sub"/>
+    <text x="208" y="176" class="lbl">#calc-out LIVE KPIs</text>
+    <text x="208" y="198" class="lbl">NET/WK · $/HR · SQFT</text>
+  </g>
+
+  <!-- 09 Rules, Mentors & 90-Day Plan -->
+  <g transform="translate(420, 664)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">09 · RULES, MENTORS &amp; PLAN (s13+s14+sci3)</text>
+    <rect x="12" y="34" width="108" height="224" class="sub"/>
+    <rect x="130" y="34" width="108" height="224" class="sub"/>
+    <rect x="248" y="34" width="108" height="224" class="sub"/>
+    <text x="20" y="54" class="lbl">COUNTY &amp; ODA</text>
+    <text x="20" y="72" class="lbl">600 SQ FT CAP</text>
+    <text x="138" y="54" class="lbl">OSU &amp; PNW</text>
+    <text x="138" y="72" class="lbl">MENTORS/GRANTS</text>
+    <text x="256" y="54" class="lbl">90-DAY GATES</text>
+    <text x="256" y="72" class="lbl">&amp; STOP RULES</text>
+  </g>
+
+  <!-- 10 Shopping List & Sources -->
+  <g transform="translate(808, 664)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">10 · BUY LIST &amp; SOURCES (s16+s15-0)</text>
+    <rect x="12" y="34" width="194" height="32" class="sub"/>
+    <text x="20" y="54" class="lbl">[data-bstep] + [data-bscale]</text>
+    <rect x="12" y="72" width="194" height="142" class="sub"/>
+    <text x="20" y="92" class="lbl">SCALABLE BUY TABLE</text>
+    <rect x="12" y="220" width="194" height="38" class="sub"/>
+    <text x="20" y="242" class="lbl">.btotals GRAND TOTAL</text>
+    <rect x="216" y="34" width="140" height="224" class="sub"/>
+    <rect x="224" y="44" width="124" height="24" class="dash"/>
+    <text x="230" y="60" class="lbl">.srcf FILTER + SEARCH</text>
+    <text x="224" y="90" class="lbl">#src-* CITATION LIST</text>
+    <text x="224" y="112" class="lbl">GITHUB BLOB LINKS</text>
+  </g>
+
+  <!-- Global Shell & Viewport Breakpoint Spec -->
+  <g transform="translate(1196, 664)">
+    <rect x="0" y="0" width="368" height="270" class="box"/>
+    <line x1="0" y1="24" x2="368" y2="24" class="sub"/>
+    <text x="8" y="16" class="h2">SHELL CHROME &amp; VIEWPORT CONTRACT</text>
+    <rect x="12" y="36" width="344" height="20" class="sub"/>
+    <text x="20" y="50" class="lbl">TOP RAIL (#rail) + HEADER (#where 00 / 10)</text>
+    <rect x="12" y="64" width="344" height="142" class="dash"/>
+    <text x="24" y="90" class="lbl">ACTIVE SPREAD CANVAS</text>
+    <text x="24" y="112" class="lbl">- DESKTOP (1920 / 1440 / 1280 / 1024): SNAP H-SCROLL</text>
+    <text x="24" y="132" class="lbl">- VERTICAL OVERFLOW ALLOWED PER SPREAD (NO ZOOM)</text>
+    <text x="24" y="152" class="lbl">- MOBILE (390x844): VERTICAL STACK SINGLE COLUMN</text>
+    <text x="24" y="172" class="lbl">- ALL COMPUTED TEXT &gt;= 12PX</text>
+    <rect x="12" y="214" width="344" height="44" class="sub"/>
+    <line x1="48" y1="214" x2="48" y2="258" class="sub"/>
+    <line x1="320" y1="214" x2="320" y2="258" class="sub"/>
+    <text x="22" y="240" class="lbl">&lt;</text>
+    <text x="72" y="240" class="lbl">BOTTOM STRIP: 00 .. 10 (ALL FIT CLEARLY)</text>
+    <text x="334" y="240" class="lbl">&gt;</text>
+  </g>
+
+  <!-- Footer Legend -->
+  <line x1="16" y1="958" x2="1584" y2="958" class="sub"/>
+  <text x="32" y="992" class="lbl">DUP v2 GATE 1 ORTHOGRAPHIC SCHEMATIC · UNIT: mushroom-deck · CAMERA_LOCKED: true · AXIS_LOCKED: true · MONOCHROME LINE-ART ONLY</text>
+</svg>
