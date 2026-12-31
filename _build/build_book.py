@@ -1,4 +1,4 @@
-# Builds the 11-spread "Mushroom File" book (v003 Human Readability Overhaul).
+# Builds the 11-spread "Mushroom Field Log" deck (v004 Field Adventurer Voice).
 # Run from repo root:  py _build/build_book.py
 # Inputs: source/data/accounts-scored.json, source/data/nw-portland-monthly-normals.csv,
 #         research/shopping-list.json, research/portland-market-research.md
@@ -11,16 +11,16 @@ E = lambda s: html.escape(str(s), quote=True)
 
 # ------------------------------------------------------------------ sources
 SOURCES = [
- ("V", "The Chesed Farms interview (our model farm, Walla Walla, WA): UpFlip video with owner Sundown Hazen, \"How Much Can You Make Growing Mushrooms?!\", May 21, 2024. Our transcript is in source/transcript-JBvXkwtBWqw.txt", "https://www.youtube.com/watch?v=JBvXkwtBWqw", "A"),
+ ("V", "The Chesed Farms interview (benchmark farm, Walla Walla, WA): UpFlip video with owner Sundown Hazen, \"How Much Can You Make Growing Mushrooms?!\", May 21, 2024. Archived transcript in source/transcript-JBvXkwtBWqw.txt", "https://www.youtube.com/watch?v=JBvXkwtBWqw", "A"),
  ("BWW", "Be Walla Walla article about Chesed Farms, \"Finding Balance in Growth\", April 28, 2025", "https://www.bewallawalla.com/blog/chesed-farms-article", "M"),
- ("OSM", "OpenStreetMap, a free public map: every food business within 16 miles and every market within 25 miles of the garage. Our copy is in source/data/osm-businesses.json", "https://www.openstreetmap.org/", "D"),
- ("CRAWL", "Our program that read 1,915 local business websites (home page plus up to 3 menu pages each), November 24, 2026. Program: _build/crawl-clues.mjs. Results: source/data/", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/source/data/accounts-scored.json", "D"),
+ ("OSM", "OpenStreetMap, a free public map: every food business within 16 miles and every market within 25 miles of the NW Portland study hub. Archived copy in source/data/osm-businesses.json", "https://www.openstreetmap.org/", "D"),
+ ("CRAWL", "Menu-crawler script that scanned 1,915 local business websites (home page plus up to 3 menu pages each), November 24, 2026. Script: _build/crawl-clues.mjs. Results: source/data/", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/source/data/accounts-scored.json", "D"),
  ("CLIM", "Open-Meteo weather history for NW Portland metro, OR, 1991-2025, monthly averages. Copy in source/data/nw-portland-monthly-normals.csv", "https://open-meteo.com/", "D"),
  ("POP", "Portland metro area population: 2,512,859 people (2020 census), via Wikipedia", "https://en.wikipedia.org/wiki/Portland_metropolitan_area", "G"),
  ("USPOP", "US population: 331,449,281 people (2020 census)", "https://en.wikipedia.org/wiki/2020_United_States_census", "G"),
  ("NASS", "US Department of Agriculture yearly mushroom report (Aug 21, 2025): US farms sold $95 million of gourmet mushrooms, 16.3 million pounds, at $5.83 a pound on average. Only six states are counted; Oregon isn't one", "https://esmis.nal.usda.gov/sites/default/release-files/r781wg03d/cn69p2568/x633h081v/mush0825.txt", "D"),
  ("TERM", "US Department of Agriculture wholesale mushroom prices at big city produce markets, Nov 24, 2026", "https://us.harmanapps.com/crops/mushrooms", "D"),
- ("R", "Our Portland market research (competitors, markets, prices, rules, grow-bag sellers), Nov 24, 2026: research/portland-market-research.md, with its own 61 sources", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research/portland-market-research.md", "C"),
+ ("R", "Portland market field notes (competitors, markets, prices, rules, grow-bag sellers), Nov 24, 2026: research/portland-market-research.md, with 61 sources", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research/portland-market-research.md", "C"),
  ("BT", "Bridgetown Mushrooms online shop: blue oyster $10-12 a lb, lion's mane $12-14 a lb", "https://bridgetown-mushrooms.com/shop", "C"),
  ("HM", "Harvest Moon Mushrooms price list: chestnut $16, lion's mane $14, pink and yellow oyster $12 a lb", "https://marketspread.com/vendor/43607/harvest-moon-mushrooms/", "C"),
  ("BB", "Brown Bottle Farm, selling to restaurants: 5-lb trays, 10-lb minimum order", "https://www.brownbottlefarm.com/wholesale", "C"),
@@ -47,8 +47,8 @@ SOURCES = [
  ("MGK", "Midwest Grow Kits lion's mane guide: grows best at 60-75 °F", "https://www.midwestgrowkits.com/blogs/growing-tips/how-to-grow-lions-mane-mushrooms-complete-guide", "C"),
  ("EPIC", "Epic Gardening chestnut mushroom guide: 60-70 °F", "https://www.epicgardening.com/chestnut-mushrooms/", "C"),
  ("OG", "Out-Grow guide to grow tents: $150-300 or more", "https://www.out-grow.com/blogs/growing-mushrooms/martha-grow-tent-vs-monotub", "C"),
- ("WB", "Our earlier spreadsheet (05-budget-and-unit-economics.xlsx): materials for one homemade 10-lb bag cost about $5.24", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/05-budget-and-unit-economics.xlsx", "A"),
- ("SHOP", "Our starter shopping list: 36 items with prices and links, checked Nov 26, 2026 (research/research-shopping-list.md; data in research/shopping-list.json). Prices change; items marked unconfirmed are estimates", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research/research-shopping-list.md", "A"),
+ ("WB", "Study spreadsheet (05-budget-and-unit-economics.xlsx): materials for one homemade 10-lb bag cost about $5.24", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/05-budget-and-unit-economics.xlsx", "A"),
+ ("SHOP", "Field kit shopping list: 36 items with prices and links, checked Nov 26, 2026 (research/research-shopping-list.md; data in research/shopping-list.json). Prices change; items marked unconfirmed are estimates", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research/research-shopping-list.md", "A"),
 ]
 SRC_IDS = {s[0] for s in SOURCES}
 
@@ -149,12 +149,12 @@ for it in SHOP:
         row["alt_url"] = canner.get("alt_url") or canner["url"]
     BUY.append(row)
 BUY.append(dict(id="rtf-freight", step=0, group="spawn", item="Shipping for the ready-to-grow bags", why="No local seller found; the bags ship from out of state",
-                qty=1, per="fixed", price=80, vendor="", url="", alt_url="", note="Our estimate: $60-100", checked="unverified"))
+                qty=1, per="fixed", price=80, vendor="", url="", alt_url="", note="Estimate: $60-100", checked="unverified"))
 
 TIERS = [
- ("T0", "Grow for ourselves", "Months 0–3", 8, False, 1.0, False, "One tent, bought bags for home use and free chef samples.", ["V"]),
- ("T1", "Small garage farm", "Months 3–9", 30, True, 0.5, False, "Homemade bags, one steam drum. Matches Chesed's Year 1.", ["BWW"]),
- ("T2", "Full garage", "Year 2", 80, True, 0.5, False, "Two drums, three tents — still under the 600 sq ft cap.", ["WCHO"]),
+ ("T0", "Starter experiment", "Months 0–3", 8, False, 1.0, False, "One tent, bought bags for home trials and chef samples.", ["V"]),
+ ("T1", "Small home setup", "Months 3–9", 30, True, 0.5, False, "Homemade bags, one steam drum. Matches Chesed's Year 1.", ["BWW"]),
+ ("T2", "Full bay capacity", "Year 2", 80, True, 0.5, False, "Two drums, three tents — still under the 600 sq ft cap.", ["WCHO"]),
  ("T3", "Leased warehouse", "Only after proof", 135, True, 0.5, True, "Chesed's scale today in a $3,500/month building.", ["V"]),
 ]
 STEPNUM = {"T0": "Step 0", "T1": "Step 1", "T2": "Step 2", "T3": "Step 3"}
@@ -222,8 +222,8 @@ def svg_map():
     S_ = 10.0
     P = lambda la, lo: ((lo - lon0) * kx * S_, -(la - lat0) * ky * S_)
     parts = [
-        '<svg class="map" role="img" aria-label="Map of clue-matched food businesses within 16 miles of the garage, colored by match tier" viewBox="-270 -270 540 540">',
-        '<title>Leads within 16 miles of the garage</title>',
+        '<svg class="map" role="img" aria-label="Map of clue-matched food businesses within 16 miles of the NW Portland study center, colored by match tier" viewBox="-270 -270 540 540">',
+        '<title>Leads within 16 miles of the study center</title>',
         '<rect x="-270" y="-270" width="540" height="540" class="map-bg"/>'
     ]
     for km, label in ((5, "3 mi"), (10, "6 mi"), (15, "9 mi"), (25, "16 mi")):
@@ -248,7 +248,7 @@ def svg_map():
         if abs(x) < 250 and abs(y) < 250:
             tx = max(-225.0, min(225.0, x))
             parts.append('<text x="%.1f" y="%.1f" class="town">%s</text>' % (tx, y - 10.0, E(name)))
-    parts.append('<circle cx="0" cy="0" r="8" class="home"/><text x="13" y="5" class="home-l">GARAGE</text>')
+    parts.append('<circle cx="0" cy="0" r="8" class="home"/><text x="13" y="5" class="home-l">CENTER</text>')
     parts.append('<g class="north"><path d="M235 -235 l8 20 l-8 -6 l-8 6z"/><text x="235" y="-242">N</text></g>')
     parts.append('</svg>')
     return "".join(parts)
@@ -333,7 +333,7 @@ def svg_cost():
         ("Shroom Traders ($30 + ship)", (V("rtf_block") + V("rtf_ship")) / (V("yield") * (1 - V("contam"))), "hot"),
         ("Mushroom Man Tan ($40 + ship)", (40 + V("rtf_ship")) / (V("yield") * (1 - V("contam"))), "hot"),
         ("MidAm ($20 + ship)", (20 + V("rtf_ship")) / (V("yield") * (1 - V("contam"))), "hot"),
-        ("Our own bag (materials)", V("own_block") / (V("yield") * (1 - V("contam"))), "cool"),
+        ("Homemade bag (materials)", V("own_block") / (V("yield") * (1 - V("contam"))), "cool"),
         ("Chef wholesale (modeled)", V("chef_price"), "price"),
         ("Farmers market blend", V("direct_price"), "price"),
         ("Chestnut at market", 16.0, "price"),
@@ -365,11 +365,11 @@ def spread(sid, num_, nav_title, kicker, title, body):
     ) % (sid, sid, E(nav_title), num_, E(kicker), sid, title, body)
 
 SPECIES_CARDS = [
- ("Blue oyster", "$10–12/lb", 69, "5 growers + grocery", "Nov–Apr (50–64 °F)", "~3 wk", "Easiest to learn, most crowded. Grow to practice, not to pitch.", "cool"),
- ("Pearl oyster", "$10–12/lb", 69, "Crowded oyster tier", "Spring & fall (59–75 °F)", "~3 wk", "Chesed's Year-1 workhorse. Reliable shoulder-season producer.", "pearl"),
- ("Pink / golden", "$12/lb", 75, "2–3 growers", "Jul–Aug (70–86 °F)", "~3 wk", "Heat-tolerant summer pick; sell within 48 hours of harvest.", "hot"),
- ("Lion's mane", "$12–14/lb", 84, "6 growers · 0 grocery", "Spring & fall (60–75 °F)", "~6 wk", "Chef favorite missing from local grocery shelves.", "lm"),
- ("Chestnut", "$16/lb", 100, "3 growers (least crowded)", "Spring & fall (60–70 °F)", "~6 wk", "Top margin, fewest rivals. Needs a 6–8 hour harvest window.", "ch"),
+ ("Blue oyster", "$10–12/lb", 69, "5 growers + grocery", "Nov–Apr (50–64 °F)", "~3 wk", "Easiest to learn, most crowded. Great first trial, tough to stand out.", "cool"),
+ ("Pearl oyster", "$10–12/lb", 69, "Crowded oyster tier", "Spring & fall (59–75 °F)", "~3 wk", "Chesed's Year-1 staple; reliable shoulder-season producer.", "pearl"),
+ ("Pink / golden", "$12/lb", 75, "2–3 growers", "Jul–Aug (70–86 °F)", "~3 wk", "Heat-tolerant summer pick; sell within 48 hours.", "hot"),
+ ("Lion's mane", "$12–14/lb", 84, "6 growers · 0 grocery", "Spring & fall (60–75 °F)", "~6 wk", "Chef favorite, surprisingly absent from local grocery shelves.", "lm"),
+ ("Chestnut", "$16/lb", 100, "3 growers (least crowded)", "Spring & fall (60–70 °F)", "~6 wk", "Top price, fewest rivals—tight 6–8 hr harvest window.", "ch"),
 ]
 def species_cards():
     out = []
@@ -381,7 +381,7 @@ def species_cards():
             '<div class="pbar-track"><span class="pbar-fill" style="width:%d%%"></span></div>'
             '<div class="sp-meta">'
             '<div><span class="ml">Competition</span><span class="mv">%s</span></div>'
-            '<div><span class="ml">Garage Season</span><span class="mv">%s</span></div>'
+            '<div><span class="ml">Local Season</span><span class="mv">%s</span></div>'
             '</div>'
             '<p class="take">%s</p>'
             '</article>' % (cls, E(n), E(cyc), E(pr), pct, E(co), E(se), E(take))
@@ -393,7 +393,7 @@ MKT = [
  ("Tamarack Park (South Hillsboro)", "4.9", "1st Wed, May–Oct", "$0 stall fee if all dates", "No fresh grower", "yes", "First Wednesday evenings May–Oct with zero stall fee if you attend every date."),
  ("Beaverton", "~6", "Sat, Feb–Nov", "$55–65/wk + $25 app", "The Mushroomery (~80 mi away)", "maybe", ""),
  ("Downtown Hillsboro", "6.4", "Sat, Apr–Oct", "$43/wk + $32 app", "KJ Mushrooms, Irie Farm", "no", ""),
- ("Cedar Mill", "Near", "Sat, May–Oct", "$45/wk + $30 app", "Packaged food only (no fresh)", "yes", "Saturday mornings right near home; no fresh mushroom farm holds a booth."),
+ ("Cedar Mill", "Near", "Sat, May–Oct", "$45/wk + $30 app", "Packaged food only (no fresh)", "yes", "Saturday mornings on the west side; no fresh mushroom farm holds a booth."),
  ("Tigard", "10.3", "Sun, May–Oct", "$45/wk + $35 app", "No fresh grower", "yes", "Sunday west-side crowd May–Oct with zero mushroom vendors listed."),
  ("Forest Grove (Adelante)", "~12", "Wed eve, May–Oct", "Fee on application", "Actively seeking mushrooms", "yes", "Wednesday evening market that explicitly asked for mushroom growers in 2026."),
  ("Portland Farmers Market (PSU)", "9.3", "Sat, year-round", "$60–65/wk + fees", "Brown Bottle, Farm & Wild, Mindful", "full 2026", ""),
@@ -404,7 +404,7 @@ def mkt_cards():
     for n, d_, w, f, v, o, blurb in MKT:
         if o != "yes":
             continue
-        dist = ("%s mi drive" % d_) if d_[0].isdigit() or d_[0] == "~" else "Near garage"
+        dist = ("%s mi drive" % d_) if d_[0].isdigit() or d_[0] == "~" else "West-side hub"
         fee_short = f.split(" + ")[0]
         out.append(
             '<article class="mkc">'
@@ -445,86 +445,86 @@ def _pipe_ico(kind, aria):
 
 PIPELINE = (
     '<div class="pipe-grid">'
-    '<article class="pipe-card st1"><div class="pipe-top"><span class="pipe-step">01</span>' + _pipe_ico("vid", "Source video") + '</div>'
-    '<h3>1 YouTube Case</h3><p>Decoded Chesed Farms into six testable garage claims.</p></article>'
+    '<article class="pipe-card st1"><div class="pipe-top"><span class="pipe-step">01</span>' + _pipe_ico("vid", "The 07:33 Spark") + '</div>'
+    '<h3>The 07:33 Spark</h3><p>Caught one local-menu tip and pulled six testable video claims.</p></article>'
 
-    '<article class="pipe-card st2"><div class="pipe-top"><span class="pipe-step">02</span>' + _pipe_ico("sci", "Peer-reviewed science") + '</div>'
-    '<h3>56 Sources Checked</h3><p>Verified recipes, spawn rates, and Oregon farm trials.</p></article>'
+    '<article class="pipe-card st2"><div class="pipe-top"><span class="pipe-step">02</span>' + _pipe_ico("sci", "Agentic Search") + '</div>'
+    '<h3>Agentic Search</h3><p>Ran parallel OrcForge lanes across 56 papers, laws, and OSU trials.</p></article>'
 
-    '<article class="pipe-card st3"><div class="pipe-top"><span class="pipe-step">03</span>' + _pipe_ico("map", "Local demand map") + '</div>'
-    '<h3>1,735 Sites Crawled</h3><p>Mapped 39 best local kitchens within 16 miles.</p></article>'
+    '<article class="pipe-card st3"><div class="pipe-top"><span class="pipe-step">03</span>' + _pipe_ico("map", "Automated Recon") + '</div>'
+    '<h3>Automated Recon</h3><p>Turned the 07:33 tip into code: crawled 1,735 local menus.</p></article>'
 
-    '<article class="pipe-card st4"><div class="pipe-top"><span class="pipe-step">04</span>' + _pipe_ico("math", "Unit economics") + '</div>'
-    '<h3>4-Step Math</h3><p>Homemade bags (~$5/lb) beat shipped bags ($30+/lb).</p></article>'
+    '<article class="pipe-card st4"><div class="pipe-top"><span class="pipe-step">04</span>' + _pipe_ico("math", "No-Excuse Kit") + '</div>'
+    '<h3>No-Excuse Kit</h3><p>Formula-checked the math and linked all 36 starter parts.</p></article>'
 
-    '<article class="pipe-card st5"><div class="pipe-top"><span class="pipe-step">05</span>' + _pipe_ico("go", "90-day test") + '</div>'
-    '<h3>90-Day Field Test</h3><p>Prove 3&#8211;5 chef orders for ~' + money(round(cum["T0"], -1)) + ' before scaling.</p></article>'
+    '<article class="pipe-card st5"><div class="pipe-top"><span class="pipe-step">05</span>' + _pipe_ico("go", "DUP Polish") + '</div>'
+    '<h3>DUP Polish</h3><p>Blind-reviewed the research dump into a calm 11-spread field log.</p></article>'
     '</div>'
 )
 
 OBJECTIVE = (
     '<div class="objective">'
-    '<div><span class="kl">Goal</span><p>Test if one NW Portland garage bay can supply home use first, then 3&#8211;5 local chefs.</p></div>'
-    '<div><span class="kl">Why</span><p>Chefs pay $12&#8211;16/lb, and chestnut and lion&#39;s mane still have clear local openings.</p></div>'
-    '<div><span class="kl">Ask</span><p>Fund a ~' + money(round(cum["T0"], -1)) + ', 90-day test in one corner with clear stop-if guardrails.</p></div>'
+    '<div><span class="kl">The Spark</span><p>&#8220;Look for statements that say they value local products&#8221; (07:33) &#8212; how hard could growing mushrooms actually be?</p></div>'
+    '<div><span class="kl">The Process</span><p>Targeted OrcForge agentic search + DUP visual polish, with primary URLs or honest unverified tags on every claim.</p></div>'
+    '<div><span class="kl">The Payoff</span><p>A no-excuse ~' + money(round(cum["T0"], -1)) + ' starter playbook: recipes, local leads, rules, and gear verified &#8212; only thing left is you.</p></div>'
     '</div>'
 )
 
 COVER_FOOT = (
     '<div class="cover-foot">'
-    '<p><b>Short Verdict:</b> Yes as a low-risk test. Profit requires homemade bags and leading with chestnut and lion&#39;s mane, not oysters.</p>'
-    '<a class="more-link" href="#s10" data-go="s10">Explore all ' + str(len(SOURCES)) + ' sources &#8594;</a>'
+    '<p><b>Field Verdict:</b> The video&#39;s workflow holds up with three science fixes&#8212;real margins unlock with homemade bags, chestnut, and lion&#39;s mane.</p>'
+    '<a class="more-link" href="#s10" data-go="s10">Browse all ' + str(len(SOURCES)) + ' trail sources &#8594;</a>'
     '</div>'
 )
 
-S.append(spread("s00", 0, "Cover", "OVERVIEW", "From one YouTube video to a verified business plan",
- '<p class="lede">We stress-tested a $200k/year garage mushroom farm against university science, 1,735 local menus, and Oregon rules.</p>'
+S.append(spread("s00", 0, "Field Log", "FIELD LOG", "One YouTube line, chased into a no-excuse playbook",
+ '<p class="lede">At 07:33 in a mushroom farm interview, the grower drops one tip: if a restaurant says they buy local, that&#39;s your customer. I used targeted agentic research to see how far that single clue goes.</p>'
  + PIPELINE + OBJECTIVE + "<!--ROADMAP-->" + COVER_FOOT
- + slide_sources(("V", "V 10:45"), "P2", "ORSARE", "OSM", "CRAWL", "HM", "R", "WCHO", "SHOP")))
+ + slide_sources(("V", "V 07:33"), "P2", "ORSARE", "OSM", "CRAWL", "HM", "R", "WCHO", "SHOP")))
 
-# ---- s01: Species & Growing
-S.append(spread("s01", 1, "Species & Growing", "HOW THEY GROW", "Chestnut &amp; lion&#39;s mane pay best &#8212; all 5 grow on one bag",
- '<p class="lede">Every species uses the same 10-lb hardwood bag, so price, local crowding, and garage temperature set the mix.</p>'
+# ---- s01: Species & Bags
+S.append(spread("s01", 1, "Species & Bags", "THE BIOLOGY", "Five mushrooms, one bag &#8212; and a surprising price gap",
+ '<p class="lede">All five fruit from the same 10-lb hardwood bag&#8212;local prices, rivals, and seasons decide what is worth chasing.</p>'
  + '<div class="cards5">' + species_cards() + '</div>'
  + growing_workflow_html()
  + slide_sources(("V", "V 03:05"), "BT", "HM", "NS", "DMT", "MGK", "EPIC", "GUELPH", "CORNELL", "BELL", "HB66", "CFR", "LIST")))
 
-# ---- s02: Garage Climate
-S.append(spread("s02", 2, "Garage Climate", "HOW THEY GROW", "NW Portland seasons pick the crop &#8212; log the garage first",
- '<p class="lede">Outdoor averages swing from 35 &#176;F in winter to 83 &#176;F in August, so matching species to the season avoids heavy climate costs.</p>'
+# ---- s02: Season Check
+S.append(spread("s02", 2, "Season Check", "THE BIOLOGY", "NW Portland seasons pick the crop &#8212; log the air first",
+ '<p class="lede">Thirty-five years of local weather swing from 35 &#176;F in winter to 83 &#176;F in August, letting the calendar handle most climate control.</p>'
  + '<div class="chart-panel"><figure>' + svg_climate()
  + '<figcaption>NW Portland metro 1991&#8211;2025 monthly outdoor normals overlaid with species fruiting ranges.</figcaption></figure></div>'
  + '<div class="season-grid">'
  + '<article class="season-card"><span class="season-when">Winter &#183; Nov&#8211;Mar</span><h3>Blue Oyster or Small Heater</h3><p>Unheated winter air fits blue oyster (50&#8211;64 &#176;F); a small tent heater unlocks pearl and lion&#39;s mane.</p></article>'
- + '<article class="season-card peak"><span class="season-when">Spring &amp; Fall &#183; Peak</span><h3>Chestnut &amp; Lion&#39;s Mane</h3><p>Prime 60&#8211;75 &#176;F windows match our highest-margin chef varieties with minimal climate spend.</p></article>'
- + '<article class="season-card hot"><span class="season-when">Summer &#183; Jul&#8211;Aug</span><h3>Pink &amp; Golden Oyster</h3><p>Heat-loving summer crop (70&#8211;86 &#176;F) handles heat waves without cooling the whole garage.</p></article>'
+ + '<article class="season-card peak"><span class="season-when">Spring &amp; Fall &#183; Peak</span><h3>Chestnut &amp; Lion&#39;s Mane</h3><p>Prime 60&#8211;75 &#176;F windows match the highest-margin chef varieties with minimal climate spend.</p></article>'
+ + '<article class="season-card hot"><span class="season-when">Summer &#183; Jul&#8211;Aug</span><h3>Pink &amp; Golden Oyster</h3><p>Heat-loving summer crop (70&#8211;86 &#176;F) handles heat waves without cooling the whole space.</p></article>'
  + '</div>'
- + '<div class="callout band"><b>Step 0 before buying gear:</b> run a $20 temperature and humidity logger in the garage for two weeks so tent controls only nudge real garage air.</div>'
+ + '<div class="callout band"><b>First field move before buying gear:</b> drop a $20 temp-and-humidity logger in the space for two weeks so controls nudge real air, not guesses.</div>'
  + slide_sources("CLIM", "DMT", "MGK", "EPIC")))
 
-# ---- s03: Video vs. Research (Showstopper!)
-S.append(spread("s03", 3, "Video vs. Research", "HOW THEY GROW", "Peer-reviewed science fixed 3 gaps in the video",
- '<p class="lede">The video gave the garage blueprint. University studies locked the real recipe, seed rate, and safe yield.</p>'
+# ---- s03: Video vs. Science (Showstopper!)
+S.append(spread("s03", 3, "Video vs. Science", "THE BIOLOGY", "Three big catches when university science met the video",
+ '<p class="lede">The YouTube tour gave a solid garage blueprint&#8212;university papers and Oregon trials caught three outcome-changing gaps.</p>'
  + research_corrections_body()
  + slide_sources(("V", "V 03:05"), ("V", "V 36:01"), "P1", "P2", "P3", "P5", "ORSARE", "PRYOR", "CORNELL", "OSU1", "OSUX", "PNWMPN", "LANE1", "LANE3")))
 
-# ---- s04: Market & Competition
-S.append(spread("s04", 4, "Market & Crowding", "WHO WOULD BUY", "Big enough for a micro-farm &#8212; skip crowded oysters",
- '<p class="lede">Portland&#39;s specialty mushroom market easily supports a garage farm when we lead where local growers are scarce.</p>'
+# ---- s04: Local Crowding
+S.append(spread("s04", 4, "Local Crowding", "THE TERRITORY", "Room for a micro-farm &#8212; just skip crowded blue oysters",
+ '<p class="lede">Mapping local growers revealed real metro appetite&#8212;and a wide-open lane where almost nobody is focused.</p>'
  + '<div class="tam">'
- + '<div class="ring1"><span class="k">Metro Market &#183; TAM</span><b>~' + money(round(tam_value, -3)) + '</b><p>~' + num(round(tam_lb_week, -2)) + ' lb/wk across 2.5M metro residents (conservative USDA floor).</p></div>'
- + '<div class="ring2"><span class="k">Reachable Kitchens &#183; SAM</span><b>' + str(sam25) + '</b><p>' + str(sam15) + ' high-fit kitchens sit within 9 miles, plus 4 open west-side markets.</p></div>'
- + '<div class="ring3"><span class="k">Year-1 Goal &#183; SOM</span><b>15&#8211;50 lb/wk</b><p>' + money(round(som_low_rev, -2)) + '&#8211;' + money(round(som_high_rev, -2)) + '/yr from 3&#8211;5 chefs and one weekly market.</p></div>'
+ + '<div class="ring1"><span class="k">Metro Demand &#183; Est.</span><b>~' + money(round(tam_value, -3)) + '</b><p>~' + num(round(tam_lb_week, -2)) + ' lb/wk across 2.5M metro residents (conservative USDA floor).</p></div>'
+ + '<div class="ring2"><span class="k">High-Fit Kitchens</span><b>' + str(sam25) + '</b><p>' + str(sam15) + ' high-fit kitchens sit within 9 miles, plus 4 open west-side markets.</p></div>'
+ + '<div class="ring3"><span class="k">Micro-Farm Slice</span><b>15&#8211;50 lb/wk</b><p>' + money(round(som_low_rev, -2)) + '&#8211;' + money(round(som_high_rev, -2)) + '/yr from 3&#8211;5 chefs and one weekly market.</p></div>'
  + '</div>'
  + '<div class="cols">'
  + '<div class="chart-panel"><span class="sec-kicker" style="margin-bottom:12px">LOCAL GROWERS BY SPECIES</span><figure>' + svg_crowd() + '<figcaption>Portland-area farms publishing each species across local directories.</figcaption></figure></div>'
  + '<div class="opening-card">'
- + '<h3>Where the Opening Is</h3>'
+ + '<h3>What the Local Recon Found</h3>'
  + '<ul class="opening-list">'
- + '<li><b>Lead with chestnut ($16/lb):</b> highest local price and only 3 growers.</li>'
- + '<li><b>Fill the lion&#39;s mane gap:</b> steady chef demand, yet missing on New Seasons and Zupan&#39;s shelves.</li>'
- + '<li><b>Claim 4 open west-side markets:</b> Tigard, Tamarack, Cedar Mill, and Forest Grove lack a fresh mushroom booth.</li>'
- + '<li class="avoid"><b>Skip blue oyster &amp; KJ&#39;s turf:</b> 5+ farms crowd oysters, and closest rival KJ Mushrooms already anchors Orenco and Hillsboro.</li>'
+ + '<li><b>Chestnut pays top dollar ($16/lb):</b> highest local price with only 3 listed growers.</li>'
+ + '<li><b>Lion&#39;s mane gap on retail shelves:</b> steady chef pull, yet absent at New Seasons and Zupan&#39;s.</li>'
+ + '<li><b>Four open west-side markets:</b> Tigard, Tamarack, Cedar Mill, and Forest Grove lack a fresh mushroom booth.</li>'
+ + '<li class="avoid"><b>Crowded turf to skip:</b> 5+ farms grow blue oyster, and veteran grower KJ Mushrooms anchors Orenco and Hillsboro.</li>'
  + '</ul></div>'
  + '</div>'
  + slide_sources(("V", "V 08:23"), ("V", "V 25:58"), "NASS", "POP", "USPOP", "OSM", "CRAWL", "R", "HM", "KJ", "NS", "ZUP", "BB", "BWW", "OSUN")))
@@ -546,7 +546,7 @@ LEADS = _lead_rows()
 _kinds = sorted({r_["k"] for r_ in LEADS})
 LEAD_FINDER = (
     '<div class="band-lg">'
-    '<div class="sec-head"><h3 class="sec-title">Live 384-Lead Finder</h3>'
+    '<div class="sec-head"><h3 class="sec-title">Interactive 384-Lead Recon Table</h3>'
     '<span class="sec-note">Closest first &#183; Nov 24, 2026 website quotes &#183; <a href="' + REPO_BLOB + 'accounts-near-garage.csv" target="_blank" rel="noopener noreferrer">Download CSV</a></span></div>'
     '<div class="finder" id="finder">'
     '<div class="fbar">'
@@ -561,8 +561,8 @@ LEAD_FINDER = (
     '</div>'
 )
 
-S.append(spread("s05", 5, "Lead Map & Finder", "WHO WOULD BUY", "1,735 local sites crawled &#8212; 39 best leads mapped &amp; live",
- '<p class="lede">We mapped every food business within 16 miles and searched their live menus for local sourcing and gourmet mushrooms.</p>'
+S.append(spread("s05", 5, "Menu Recon Map", "THE TERRITORY", "1,735 local menus crawled &#8212; 39 standout leads mapped",
+ '<p class="lede">Turning the video&#39;s 07:33 tip into code: a custom script mapped every food spot within 16 miles and scanned their live menus for local sourcing and gourmet fungi.</p>'
  + '<div class="map-hero">'
  + '<div class="map-box"><figure>' + svg_map()
  + '<ul class="map-legend">'
@@ -583,15 +583,15 @@ S.append(spread("s05", 5, "Lead Map & Finder", "WHO WOULD BUY", "1,735 local sit
  + '<figcaption>Minimums only: ' + num(F["unreadableJs"]) + ' JS/PDF menus could not be read automatically.</figcaption></figure></div>'
  + '</div></div>'
  + LEAD_FINDER
- + slide_sources(("V", "V 07:34"), "OSM", "CRAWL")))
+ + slide_sources(("V", "V 07:33"), "OSM", "CRAWL")))
 
 # ---- s06: Farmers Markets
-S.append(spread("s06", 6, "Farmers Markets", "WHO WOULD BUY", "Four nearby markets have open slots for a fresh grower",
- '<p class="lede">Weekly stalls run $40&#8211;65 plus $1M liability insurance. Applications open December through February.</p>'
+S.append(spread("s06", 6, "Farmers Markets", "THE TERRITORY", "Four nearby markets with zero fresh mushroom booths",
+ '<p class="lede">Nine local market handbooks revealed four open west-side slots&#8212;stalls run $40&#8211;65/wk plus $1M insurance.</p>'
  + views("mkts", [
-     ("open", "Open to Us (4)",
+     ("open", "Open Slots (4)",
       '<div class="cards4">' + mkt_cards() + '</div>'
-      '<div class="callout amber"><b>Skip at first:</b> Orenco Station and Downtown Hillsboro, where closest rival KJ Mushrooms already holds both slots.</div>'),
+      '<div class="callout amber"><b>Crowded turf:</b> Orenco Station and Downtown Hillsboro already have veteran grower KJ Mushrooms holding both slots.</div>'),
      ("all", "All 9 Compared",
       '<div class="finder"><div class="scroll-x"><table class="mk"><thead><tr><th>Market</th><th class="n">Miles</th><th>Cost</th><th>Mushroom sellers now</th><th>Open?</th></tr></thead><tbody>' + mkt_rows() + '</tbody></table></div></div>')
  ], "View")
@@ -623,12 +623,12 @@ def step_stack_html():
 
 CALC_SHELL = (
     '<div class="calc-shell">'
-    '<div class="sec-head"><h3 class="sec-title">Live Unit-Economics Calculator</h3>'
-    '<span class="sec-note">Drag sliders or edit prices to test weekly net, hourly pay, and the 600 sq ft garage cap.</span></div>'
+    '<div class="sec-head"><h3 class="sec-title">Interactive Unit-Economics Simulator</h3>'
+    '<span class="sec-note">Drag sliders or edit prices to test weekly net, hourly pay, and the 600 sq ft home cap.</span></div>'
     '<div class="calc-grid">'
     '<form class="calc" id="calc">'
     '<label>Pounds / week <output id="o-lb">30 lb</output><input type="range" id="i-lb" min="4" max="150" step="1" value="30"></label>'
-    '<label>Grow bags <select id="i-own"><option value="1" selected>Make our own ($6.32)</option><option value="0">Buy ready-to-grow</option></select></label>'
+    '<label>Grow bags <select id="i-own"><option value="1" selected>Make from scratch ($6.32)</option><option value="0">Buy ready-to-grow</option></select></label>'
     '<label>Share sold to chefs <output id="o-chef">50%</output><input type="range" id="i-chef" min="0" max="100" step="5" value="50"></label>'
     '<label>Chef price ($/lb) <input type="number" id="i-cp" min="1" max="40" step="0.5" value="' + str(V("chef_price")) + '"></label>'
     '<label>Market price ($/lb) <input type="number" id="i-dp" min="1" max="40" step="0.5" value="' + str(V("direct_price")) + '"></label>'
@@ -650,20 +650,20 @@ CALC_SHELL = (
     '</div>'
 )
 
-S.append(spread("s07", 7, "Money & Calculator", "THE PLAN", "Homemade bags make the margin; renting loses money",
- '<p class="lede">Shipped bags cost $' + "%.0f&#8211;%.0f" % (_rtf_lo, _rtf_hi) + ' per pound grown; making our own cuts materials to ~$' + "%.0f" % _own + '/lb and unlocks garage profit.</p>'
+S.append(spread("s07", 7, "Math & Simulator", "THE REALITY CHECK", "Homemade bags make the math work; renting breaks it",
+ '<p class="lede">Shipped blocks cost $' + "%.0f&#8211;%.0f" % (_rtf_lo, _rtf_hi) + '/lb harvested&#8212;scratch bags drop materials to ~$' + "%.0f" % _own + '/lb and flip the unit economics.</p>'
  + '<div class="econ-hero">'
  + '<div class="chart-panel"><span class="sec-kicker" style="margin-bottom:14px">COST PER LB: BOUGHT VS. HOMEMADE</span><figure>' + svg_cost()
- + '<figcaption>Includes 10% learning loss. Use bought bags only for the 90-day test.</figcaption></figure></div>'
+ + '<figcaption>Includes 10% learning loss. Bought blocks only make sense for a short trial.</figcaption></figure></div>'
  + '<div class="chart-panel"><span class="sec-kicker">4-STEP SCALING LADDER</span>' + step_stack_html()
  + '<p class="small-note">At 2.0 lb/bag &amp; $12 chef price, Step 1 climbs from ' + money(tier_rows[1]["per_hour"]) + '/hr to <b>' + money(SENS["both"]["per_hour"]) + '/hr</b>.</p>'
  + '</div></div>'
  + CALC_SHELL
  + slide_sources(("V", "V 04:20"), ("V", "V 12:00"), "ST", "MMT", "MIDAM", "WB", "BWW", "WCHO", "R", "OSUN")))
 
-# ---- s08: Rules & 90-Day Verdict
-S.append(spread("s08", 8, "Rules & 90-Day Plan", "THE PLAN", "Start nearly free legally &#8212; prove it in 90 days or stop",
- '<p class="lede">Washington County and Oregon allow a lean home start if we stay indoors, sell fresh whole mushrooms, and verify zoning first.</p>'
+# ---- s08: Rules & Field Test
+S.append(spread("s08", 8, "Rules & Field Test", "THE REALITY CHECK", "Surprisingly light legal barrier &#8212; and a 90-day field test",
+ '<p class="lede">Washington County codes and Oregon ODA rules allow a lean indoor test with minimal permits&#8212;once zoning clears.</p>'
  + '<div class="rules-grid">'
  + '<article class="rule-card"><div class="rule-top"><h3>County Garage</h3><span class="pill sage">$0 Exempt</span></div><ul class="ticks">'
  + '<li><b>Free exempt home business</b> if no customers visit and lot is not zoned farm/forest (otherwise $2,188 permit).</li>'
@@ -678,20 +678,20 @@ S.append(spread("s08", 8, "Rules & 90-Day Plan", "THE PLAN", "Start nearly free 
  + '<li>Apply December&#8211;February; Hillsboro inspects new farms before approval.</li>'
  + '</ul></article>'
  + '</div>'
- + '<div class="answer"><span class="stamp">VERDICT</span><p><b>Run a 90-day test (~' + money(round(cum["T0"], -1)) + ').</b> Win 3&#8211;5 chef accounts with chestnut and lion&#39;s mane, and measure real yield before spending Step-1 money (~' + money(round(cum["T1"], -1)) + ').</p></div>'
+ + '<div class="answer"><span class="stamp">FIELD VERDICT</span><p><b>Worth a ~' + money(round(cum["T0"], -1)) + ', 90-day curiosity test.</b> Validate 3&#8211;5 chef orders on chestnut &amp; lion&#39;s mane and log real yield before spending ~' + money(round(cum["T1"], -1)) + '.</p></div>'
  + '<div class="verdict-grid">'
- + '<div><h3 class="sec-title">90-Day Timeline</h3><div class="phase-list">'
- + '<div class="phase-item"><span class="phase-when">Weeks 0&#8211;2</span><b>3 Calls &amp; Temp Logger</b><p>Confirm county zoning, ODA written OK, and OSU Extension; log garage air 14 days.</p></div>'
- + '<div class="phase-item"><span class="phase-when">Weeks 0&#8211;4</span><b>Visit ' + str(BANDS["A"]["15"]) + ' Tier-A Kitchens (&le;9 mi)</b><p>Pitch a dish-specific mushroom; ask species, weekly pounds, and price.</p></div>'
- + '<div class="phase-item"><span class="phase-when">Weeks 2&#8211;8</span><b>1-Tent Test Bench (10 Bought Bags)</b><p>Fruit the two species chefs requested and deliver free sample boxes.</p></div>'
- + '<div class="phase-item"><span class="phase-when">Weeks 6&#8211;12</span><b>First Homemade Steam Batches</b><p>Run 79/20/1 oak + soy hulls + 5% spawn at probe-verified 194 &#176;F core.</p></div>'
- + '<div class="phase-item"><span class="phase-when">Dec &#8211; Feb</span><b>Apply to 4 Open West-Side Markets</b><p>Submit applications for Tigard, Tamarack Park, Adelante, and Cedar Mill.</p></div>'
+ + '<div><h3 class="sec-title">90-Day Field Test</h3><div class="phase-list">'
+ + '<div class="phase-item"><span class="phase-when">Weeks 0&#8211;2</span><b>3 Calls &amp; Air Logger</b><p>Confirm zoning, ODA written OK, and OSU Extension; log air 14 days.</p></div>'
+ + '<div class="phase-item"><span class="phase-when">Weeks 0&#8211;4</span><b>Sound Out ' + str(BANDS["A"]["15"]) + ' Tier-A Kitchens (&le;9 mi)</b><p>Ask chefs desired species, weekly pounds, and realistic price.</p></div>'
+ + '<div class="phase-item"><span class="phase-when">Weeks 2&#8211;8</span><b>1-Tent Bench Trial (10 Bought Bags)</b><p>Fruit the top two chef species and deliver fresh sample boxes.</p></div>'
+ + '<div class="phase-item"><span class="phase-when">Weeks 6&#8211;12</span><b>First Scratch Steam Batches</b><p>Run 79/20/1 oak + soy hulls + 5% spawn at 194 &#176;F probe-verified core.</p></div>'
+ + '<div class="phase-item"><span class="phase-when">Dec &#8211; Feb</span><b>Apply to 4 Open Markets</b><p>Submit forms for Tigard, Tamarack Park, Adelante, and Cedar Mill.</p></div>'
  + '</div></div>'
- + '<div class="card"><h3 style="margin-bottom:14px">Stop If</h3><ul class="ticks kill">'
- + '<li><b>Fewer than 3 chefs</b> commit to a weekly trial order after 15 kitchen visits.</li>'
+ + '<div class="card"><h3 style="margin-bottom:14px">Walk-Away Signals</h3><ul class="ticks kill">'
+ + '<li><b>Fewer than 3 chefs</b> want a weekly trial order after 15 kitchen conversations.</li>'
  + '<li><b>Over 15% bag loss</b> persists after three probe-monitored steam batches.</li>'
- + '<li><b>Under $15/hr real pay</b> at Step 1 on measured yields and chef prices.</li>'
- + '<li><b>Zoning or ODA block</b> prevents exempt garage growing or fresh direct sales.</li>'
+ + '<li><b>Under $15/hr real return</b> at Step 1 on measured yields and chef prices.</li>'
+ + '<li><b>Zoning or ODA block</b> prevents exempt indoor growing or fresh direct sales.</li>'
  + '</ul></div>'
  + '</div>'
  + slide_sources(("V", "V 14:16"), "WCHO", "WCFEE", "OSUX", "ORS", "ODA", "WM", "HFM", "TFM", "ADL", "CMFM", "R")))
@@ -742,8 +742,8 @@ def buylist_html():
             '<thead><tr><th>What to buy &amp; why</th><th class="n">Qty</th><th class="n">Each</th><th class="n">Total</th><th>Vendor</th></tr></thead><tbody></tbody></table></div>'
             '<script type="application/json" id="buy1-data">%s</script></div>') % (bar, json.dumps({"items": rows, "steps": steps}, ensure_ascii=False).replace("</", r"</"))
 
-S.append(spread("s09", 9, "What to Buy", "THE PLAN", "Starter cart: ~" + money(round(cum["T0"], -1)) + " to test, every vendor linked",
- '<p class="lede">Switch Step 0, 1, or 2 and adjust tent, rack, or drum counts. Prices were checked Nov 26, 2026; unconfirmed estimates are tagged.</p>'
+S.append(spread("s09", 9, "Field Kit", "THE REALITY CHECK", "Field kit breakdown: ~" + money(round(cum["T0"], -1)) + " to run the first experiment",
+ '<p class="lede">Toggle Step 0, 1, or 2 and scale tents, racks, or drums. Nov 26, 2026 spot checks; estimates tagged.</p>'
  + buylist_html()
  + '<p class="small-note">Source the spare fridge and steel drum used. Verify live vendor pricing before ordering (checked Nov 26, 2026).</p>'
  + slide_sources("SHOP", "WM")))
@@ -776,7 +776,7 @@ def source_spread():
         + '<span class="fcount" aria-live="polite"></span></div>'
         + '<div class="ftable"><ol class="sources">' + sources_list(0, None) + '</ol></div></div>'
     )
-    return spread("s10", 10, "56 Sources", "SOURCES", "%d verified sources &#8212; research, gov &amp; field data" % len(SOURCES), body)
+    return spread("s10", 10, "56 Sources", "TRAIL MARKERS", "%d verified sources &#8212; papers, public records &amp; field data" % len(SOURCES), body)
 
 S.append(source_spread())
 
@@ -784,9 +784,9 @@ S.append(source_spread())
 _id = lambda h: re.search(r'<section class="spread" id="([^"]+)"', h).group(1)
 _by = {_id(h): h for h in S}
 PARTS = [
- ("grow", "How They Grow", "HOW THEY GROW", "Species, garage climate &amp; science checks", ["s01", "s02", "s03"]),
- ("buy", "Who Would Buy", "WHO WOULD BUY", "Metro demand, lead map &amp; open markets", ["s04", "s05", "s06"]),
- ("plan", "The Plan", "THE PLAN", "Calculator, rules, 90-day test &amp; cart", ["s07", "s08", "s09"]),
+ ("grow", "The Biology", "THE BIOLOGY", "Species, local seasons &amp; lab checks", ["s01", "s02", "s03"]),
+ ("buy", "The Territory", "THE TERRITORY", "Local crowding, menu recon &amp; markets", ["s04", "s05", "s06"]),
+ ("plan", "The Reality Check", "THE REALITY CHECK", "Math simulator, rules &amp; field kit", ["s07", "s08", "s09"]),
 ]
 _order = ["s00"] + [x for p in PARTS for x in p[4]] + ["s10"]
 assert set(_by.keys()) == set(_order), (set(_by.keys()), set(_order))
@@ -838,12 +838,12 @@ CSS = open(os.path.join(ROOT, "_build", "book.css"), encoding="utf-8").read()
 JS = open(os.path.join(ROOT, "_build", "book.js"), encoding="utf-8").read()
 page = (
     '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">'
-    '<title>Garage Mushroom File: NW Portland Metro</title>' + FONTS_HEAD + '<style>' + CSS + '</style></head><body>'
-    '<a class="skip" href="#s00">Skip to the book</a>'
+    '<title>Mushroom Field Log: Following One YouTube Video Into the Wild</title>' + FONTS_HEAD + '<style>' + CSS + '</style></head><body>'
+    '<a class="skip" href="#s00">Skip to the field log</a>'
     '<div class="rail" aria-hidden="true"><i id="rail"></i></div>'
     '<header class="top">'
     '<span class="mark">MF</span>'
-    '<span class="brand">MUSHROOM FILE No. 01<small>NW PORTLAND METRO · OPEN FIELD STUDY · NOV 2026</small></span>'
+    '<span class="brand">MUSHROOM FIELD LOG No. 01<small>A YOUTUBE RABBIT HOLE · NW PORTLAND METRO · NOV 2026</small></span>'
     '<div class="top-meta">'
     '<a class="gh-link" href="' + REPO_URL + '" target="_blank" rel="noopener noreferrer" aria-label="View repository on GitHub">' + GH_SVG + '<span>GitHub</span></a>'
     '<span class="key-hint">&#8592; &#8594; keys</span>'

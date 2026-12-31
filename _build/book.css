@@ -1914,6 +1914,10 @@ nav.strip {
   .fseg { font-size: 12.5px; padding: 0 10px; }
 }
 
+@media (max-width: 600px) {
+  .scroll-cue { display: none !important; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .book { scroll-behavior: auto; }
   * { transition: none !important; }

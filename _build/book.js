@@ -209,7 +209,7 @@ mark();
       ['Bags to start each week',blocks+' bags',''],
       ['Weekly gross sales',money(rev),''],
       ['Weekly operating costs',money(cost),''],
-      ['Weekly net (before paying ourselves)',money(c),c<0?'bad big':'good big'],
+      ['Weekly net (before grower pay)',money(c),c<0?'bad big':'good big'],
       ['Annualized net (52 weeks)',money(c*52),c<0?'bad':'good'],
       ['Hands-on work each week',hrs.toFixed(1)+' hrs',''],
       ['Effective hourly pay',c>0?money(c/hrs)+' / hr':'loses money',c>0?(c/hrs<15?'warn':'good'):'bad'],

@@ -1,4 +1,4 @@
-# Science & literature spreads for the 11-slide Mushroom File deck (v003 Human Readability).
+# Science & literature spreads for the 11-slide Mushroom Field Log deck (v004 Field Adventurer Voice).
 # Loaded by build_book.py; registers peer-reviewed & extension SOURCES and provides
 # airy visual builders for Slide 01 (4-step grow strip) and Slide 03 (Video vs. Research).
 
@@ -8,11 +8,11 @@ SOURCES.extend([
  ("P3", "Rugolo and others, oyster mushrooms on pine and other sawdusts, Maderas, 2020 (peer-reviewed). Plain pine grew no mushrooms", "https://doi.org/10.4067/S0718-221X2020005000410", "P"),
  ("P5", "Chestnut mushroom (Pholiota adiposa) on oak sawdust + rice bran, Journal of Mushrooms, 2015 (peer-reviewed). 61-63% water", "https://doi.org/10.14480/JM.2015.13.1.21", "P"),
  ("OSU1", "Oregon State University Extension, EM 9364: growing mushrooms (mentions 5-pound hardwood sawdust and bran blocks)", "https://extension.oregonstate.edu/sites/default/files/catalog/auto/EM9364.pdf", "G"),
- ("LANE1", "Our science summary: the bag recipe (research-s1-substrate-recipe.md), with the papers' tables and our checks", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research-s1-substrate-recipe.md", "A"),
+ ("LANE1", "Field science summary: the bag recipe (research-s1-substrate-recipe.md), with published tables and cross-checks", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research-s1-substrate-recipe.md", "A"),
  ("ORSARE", "Mountain Forage (Southern Oregon), USDA Western SARE farmer grant FW23-422, final report, with OSU Small Farms as advisor. 3-lb bags on oak sawdust pellets, first picking: blue oyster 358 g (no add-in) and 350 g (10% wheat bran), lion's mane 271 g. Food-grade oak pellets cost $0.60-0.75 a lb", "https://projects.sare.org/project-reports/fw23-422/", "G"),
  ("PRYOR", "Whitmore, Coon, Rodriguez, Fisher and Pryor (Oregon State University), oyster mushrooms: the growing mix changed yield by 77%, light color didn't change yield, Horticulturae, Nov 2025 (peer-reviewed)", "https://www.mdpi.com/2311-7524/11/12/1430", "P"),
  ("PNWMPN", "OSU Extension: the Pacific Northwest Mushroom Producers Network, started in 2022 by OSU Metro Small Farms (Heidi Noordijk); join at pnwmpn@gmail.com (Small Farm News, Fall 2025)", "https://extension.oregonstate.edu/impact/mushroom-producers-network-provides-mentorship-resource-sharing", "G"),
- ("LANE3", "Our summary of OSU and university people, programs and money (research-s3-osu-and-researchers.md), 31 sources", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research-s3-osu-and-researchers.md", "A"),
+ ("LANE3", "Field summary of OSU and university researchers, programs, and grants (research-s3-osu-and-researchers.md), 31 sources", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research-s3-osu-and-researchers.md", "A"),
  ("CORNELL", "Cornell Small Farms Program, \"Seven Stages of Cultivation\": keep CO2 under 1,000 ppm (oysters 800), change the air every 5-10 minutes, about 21 days to fill a sawdust bag (14 days with seed mixed through, 24 days spread on top)", "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/", "G"),
  ("GUELPH", "University of Guelph thesis: green mold (Trichoderma) survived 140 °F for 21 hours", "https://atrium.lib.uoguelph.ca/server/api/core/bitstreams/fc853756-3f05-40c0-9bc0-785eaeff22b2/content", "P"),
  ("CFR", "US food law 21 CFR 112.2: mushrooms are not on the \"rarely eaten raw\" list, so the federal produce-safety rule can apply", "https://www.law.cornell.edu/cfr/text/21/112.2", "G"),
@@ -20,7 +20,7 @@ SOURCES.extend([
  ("HB66", "USDA Agriculture Handbook 66, mushroom chapter: store at 32-34 °F and 95% humidity", "https://permanent.fdlp.gov/gpo66112/www.ba.ars.usda.gov/hb66/mushroom.pdf", "G"),
  ("BELL", "Bellettini and others, \"Factors affecting mushroom Pleurotus\", Saudi Journal of Biological Sciences, 2017 (peer-reviewed): 80-85% humidity and 200-640 lux of light for 8-12 hours while fruiting", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486501/", "P"),
  ("LIST", "Listeria in mushroom growing rooms: found in 14.3% of samples from king oyster farms (review in Frontiers in Microbiology, 2026); FDA: a 2020 enoki outbreak made 26 people sick", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13111447/", "P"),
- ("LANE2", "Our summary of the growing process: sterilizing, growing climate, storage and food safety (research-s2-process-and-climate.md), 28 sources", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research-s2-process-and-climate.md", "A"),
+ ("LANE2", "Field summary of the growing process: sterilizing, climate, storage, and food safety (research-s2-process-and-climate.md), 28 sources", "https://github.com/laviefatigue/mushroom-research-demo/blob/main/research-s2-process-and-climate.md", "A"),
 ])
 SRC_IDS.update({
  "P1", "P2", "P3", "P5", "OSU1", "LANE1", "ORSARE", "PRYOR", "PNWMPN", "LANE3",
@@ -48,8 +48,8 @@ def growing_workflow_html():
     return (
         '<div class="band-lg">'
         '<div class="sec-head">'
-        '<h3 class="sec-title">How every bag grows</h3>'
-        '<span class="sec-note">Same 4 steps for all five species — only tent temperature shifts.</span>'
+        '<h3 class="sec-title">Inside the 4-stage grow cycle</h3>'
+        '<span class="sec-note">Same rhythm for all five species &#8212; only fruiting temperature shifts.</span>'
         '</div>'
         '<div class="wf-grid">%s</div>'
         '</div>' % "".join(cards)
@@ -81,7 +81,7 @@ def research_corrections_body():
     ], 6.0)
 
     c3_bars = _metric_bars([
-        ("Budget floor", 1.5, "1.5 lb", "amber"),
+        ("Safe floor", 1.5, "1.5 lb", "amber"),
         ("OR Lion's mane", 2.0, "2.0 lb", "sage"),
         ("OR Blue oyster", 2.6, "2.6 lb", "sage"),
     ], 3.0)
@@ -105,7 +105,7 @@ def research_corrections_body():
         '<article class="delta-card">'
         '<div class="delta-kicker"><span class="delta-tag">03 &#183; Safe yield</span><span class="delta-badge amber">safe budget</span></div>'
         '<div class="delta-shift"><span class="from">~2.0 lb/bag</span><span class="arr">&#8594;</span><strong class="to">1.5 lb floor</strong></div>'
-        '<p class="delta-desc">Budget 1.5 lb/bag while learning; dialed-in Oregon farms hit 2.0&#8211;2.6 lb.</p>'
+        '<p class="delta-desc">Budget 1.5 lb/bag while learning; dialed-in Oregon farms reach 2.0&#8211;2.6 lb.</p>'
         + c3_bars +
         '</article>'
         '</div>'
@@ -134,8 +134,8 @@ def research_corrections_body():
     mentors = (
         '<div class="mentors-band">'
         '<div class="sec-head">'
-        '<h3 class="sec-title">Local Mentors &amp; Grants</h3>'
-        '<span class="sec-note">Oregon programs already supporting small specialty growers</span>'
+        '<h3 class="sec-title">Oregon Labs, Mentors &amp; Grants</h3>'
+        '<span class="sec-note">Field resources backing small Pacific Northwest growers</span>'
         '</div>'
         '<div class="osu-strip">'
         '<div class="osu-card">'

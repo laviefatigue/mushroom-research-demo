@@ -19,6 +19,16 @@
       "rev": "v003",
       "sha256": "34030d11552b24a8d859e341fff1effbf7da149ed2308d7d94c3db47e72dfe29",
       "sealed_at": "2026-12-30T02:48:37.653Z"
+    },
+    {
+      "rev": "v004",
+      "sha256": "fd47d8a01a47b9bacadc3197cb0126182cf8e83d620971b3e8072980a2925913",
+      "sealed_at": "2026-12-31T05:20:14.911Z"
+    },
+    {
+      "rev": "v005",
+      "sha256": "ab04e5f9638eb3921b8b4ddcc8473214c23b09788062158705bdfd5814fd594d",
+      "sealed_at": "2026-12-31T05:30:27.785Z"
     }
   ],
   "dispatches": [
@@ -45,6 +55,22 @@
       "builder_route": "antigravity/gemini-4-neon-high",
       "builder_session_id": "task3c-v003",
       "dispatched_at": "2026-12-30T02:27:26.251Z"
+    },
+    {
+      "slot": "copy-v004",
+      "lane": "copy-v004",
+      "rev": "v004",
+      "builder_route": "antigravity/gemini-4-neon-high",
+      "builder_session_id": "copy-v004",
+      "dispatched_at": "2026-12-31T05:14:39.564Z"
+    },
+    {
+      "slot": "story-v005",
+      "lane": "story-v005",
+      "rev": "v005",
+      "builder_route": "antigravity/gemini-4-neon-high",
+      "builder_session_id": "story-v005",
+      "dispatched_at": "2026-12-31T05:24:22.775Z"
     }
   ]
 }

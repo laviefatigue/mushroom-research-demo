@@ -207,12 +207,12 @@
    "runs": 0,
    "sqft": 52,
    "key": "T0",
-   "name": "Grow for ourselves",
+   "name": "Starter experiment",
    "when": "Months 0\u20133",
    "own": false,
    "chef": 1.0,
    "lease": false,
-   "blurb": "One tent, bought bags for home use and free chef samples.",
+   "blurb": "One tent, bought bags for home trials and chef samples.",
    "src": [
     "V"
    ],
@@ -232,7 +232,7 @@
    "runs": 3,
    "sqft": 148,
    "key": "T1",
-   "name": "Small garage farm",
+   "name": "Small home setup",
    "when": "Months 3\u20139",
    "own": true,
    "chef": 0.5,
@@ -257,7 +257,7 @@
    "runs": 8,
    "sqft": 172,
    "key": "T2",
-   "name": "Full garage",
+   "name": "Full bay capacity",
    "when": "Year 2",
    "own": true,
    "chef": 0.5,
@@ -503,7 +503,7 @@
     "vendor": "",
     "url": "",
     "alt_url": "",
-    "note": "Our estimate: $60-100",
+    "note": "Estimate: $60-100",
     "checked": "unverified"
    }
   ],
